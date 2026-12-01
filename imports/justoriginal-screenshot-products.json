@@ -1,0 +1,1883 @@
+{
+  "source": "https://justoriginal.shop",
+  "scope": "20 unique products visible in the user supplied screenshots, including the two partially visible Lacoste jackets",
+  "inventory_policy": "User requested stock 1 for each source-available size; 0 for unavailable sizes. Source does not disclose inventory quantities.",
+  "products": [
+    {
+      "source_id": "8866418065614",
+      "source_url": "https://justoriginal.shop/products/emporio-armani-french-terry-jersey-sweatshirt-with-embroidered-signature-logo-navy-blue",
+      "name": "Emporio Armani French terry jersey sweatshirt with embroidered signature logo Navy Blue",
+      "slug": "emporio-armani-french-terry-jersey-sweatshirt-with-embroidered-signature-logo-navy-blue",
+      "existing_slug": null,
+      "price": 7000.0,
+      "compare_at_price": null,
+      "currency": "PKR",
+      "category_id": "men",
+      "subcategory": "Sweatshirt",
+      "brand": "Emporio Armani",
+      "color": "Navy Blue",
+      "description": "Product details\nRibbed knit crossover V-neck sweatshirt, made from pure cotton French terry jersey, featuring front logo embroidery with stitched edges. An essential garment for a casual and modern look.\n• The model is 188 cm tall and is wearing size 48/M (Italian Size)\nRegular fit\nFrench terry jersey\nRib-knit V-neck\nLong sleeves\nLogo embroidery\nBrushed lining",
+      "variants": [
+        {
+          "size": "XS",
+          "color": "Navy Blue",
+          "stock": 0,
+          "source_available": false,
+          "source_variant_id": "48567523639502",
+          "sku": "SKU-31427"
+        },
+        {
+          "size": "S",
+          "color": "Navy Blue",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567523672270",
+          "sku": "SKU-31428"
+        },
+        {
+          "size": "M",
+          "color": "Navy Blue",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567523705038",
+          "sku": "SKU-31429"
+        },
+        {
+          "size": "L",
+          "color": "Navy Blue",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567523737806",
+          "sku": "SKU-31430"
+        },
+        {
+          "size": "XL",
+          "color": "Navy Blue",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567523770574",
+          "sku": "SKU-31431"
+        },
+        {
+          "size": "XXL",
+          "color": "Navy Blue",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567523803342",
+          "sku": "SKU-31432"
+        }
+      ],
+      "images": [
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/EM005224_AF13713_UB118_F_SS2026.jpg?v=1795685367",
+          "source_id": "40947408896206",
+          "local_path": "tmp/justoriginal-originals/8866418065614/40947408896206.jpg",
+          "width": 1024,
+          "height": 1280
+        },
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/EM005224_AF13713_UB118_D_SS2026.jpg?v=1795685384",
+          "source_id": "40947412173006",
+          "local_path": "tmp/justoriginal-originals/8866418065614/40947412173006.jpg",
+          "width": 1024,
+          "height": 1280
+        },
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/EM005224_AF13713_UB118_R_SS2026.jpg?v=1795685393",
+          "source_id": "40947413713102",
+          "local_path": "tmp/justoriginal-originals/8866418065614/40947413713102.jpg",
+          "width": 1024,
+          "height": 1280
+        },
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/EM005224_AF13713_UB118_E_SS2026.jpg?v=1795685402",
+          "source_id": "40947415843022",
+          "local_path": "tmp/justoriginal-originals/8866418065614/40947415843022.jpg",
+          "width": 1024,
+          "height": 1280
+        },
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/EM005224_AF13713_UB118_A_SS2026.jpg?v=1795685411",
+          "source_id": "40947417645262",
+          "local_path": "tmp/justoriginal-originals/8866418065614/40947417645262.jpg",
+          "width": 1024,
+          "height": 1280
+        }
+      ]
+    },
+    {
+      "source_id": "8866418360526",
+      "source_url": "https://justoriginal.shop/products/emporio-armani-french-terry-jersey-sweatshirt-with-embroidered-signature-logo-grey",
+      "name": "Emporio Armani French terry jersey sweatshirt with embroidered signature logo Grey",
+      "slug": "emporio-armani-french-terry-jersey-sweatshirt-with-embroidered-signature-logo-grey",
+      "existing_slug": null,
+      "price": 7000.0,
+      "compare_at_price": null,
+      "currency": "PKR",
+      "category_id": "men",
+      "subcategory": "Sweatshirt",
+      "brand": "Emporio Armani",
+      "color": "Grey",
+      "description": "Ribbed knit crossover V-neck sweatshirt, made from pure cotton French terry jersey, featuring front logo embroidery with stitched edges. An essential garment for a casual and modern look.\n• The model is 188 cm tall and is wearing size 48/M (Italian Size)\nRegular fit\nFrench terry jersey\nRib-knit V-neck\nLong sleeves\nLogo embroidery\nBrushed lining",
+      "variants": [
+        {
+          "size": "XS",
+          "color": "Grey",
+          "stock": 0,
+          "source_available": false,
+          "source_variant_id": "48567524098254",
+          "sku": "SKU-31433"
+        },
+        {
+          "size": "S",
+          "color": "Grey",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567524131022",
+          "sku": "SKU-31434"
+        },
+        {
+          "size": "M",
+          "color": "Grey",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567524163790",
+          "sku": "SKU-31435"
+        },
+        {
+          "size": "L",
+          "color": "Grey",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567524196558",
+          "sku": "SKU-31436"
+        },
+        {
+          "size": "XL",
+          "color": "Grey",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567524229326",
+          "sku": "SKU-31437"
+        },
+        {
+          "size": "XXL",
+          "color": "Grey",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567524262094",
+          "sku": "SKU-31438"
+        }
+      ],
+      "images": [
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/EM005224_AF13713_U8049_F_SS2026.jpg?v=1795685643",
+          "source_id": "40947465781454",
+          "local_path": "tmp/justoriginal-originals/8866418360526/40947465781454.jpg",
+          "width": 1024,
+          "height": 1280
+        },
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/EM005224_AF13713_U8049_D_SS2026.jpg?v=1795685652",
+          "source_id": "40947468042446",
+          "local_path": "tmp/justoriginal-originals/8866418360526/40947468042446.jpg",
+          "width": 1024,
+          "height": 1280
+        },
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/EM005224_AF13713_U8049_R_SS2026.jpg?v=1795685666",
+          "source_id": "40947471155406",
+          "local_path": "tmp/justoriginal-originals/8866418360526/40947471155406.jpg",
+          "width": 1024,
+          "height": 1280
+        },
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/EM005224_AF13713_U8049_E_SS2026.jpg?v=1795685675",
+          "source_id": "40947473023182",
+          "local_path": "tmp/justoriginal-originals/8866418360526/40947473023182.jpg",
+          "width": 1024,
+          "height": 1280
+        },
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/EM005224_AF13713_U8049_A_SS2026.jpg?v=1795685684",
+          "source_id": "40947475185870",
+          "local_path": "tmp/justoriginal-originals/8866418360526/40947475185870.jpg",
+          "width": 1024,
+          "height": 1280
+        }
+      ]
+    },
+    {
+      "source_id": "8866418589902",
+      "source_url": "https://justoriginal.shop/products/armani-exchange-sweatshirt-in-bonded-stretch-cotton-navy-blue",
+      "name": "Armani Exchange sweatshirt in bonded stretch cotton Navy Blue",
+      "slug": "armani-exchange-sweatshirt-in-bonded-stretch-cotton-navy-blue",
+      "existing_slug": null,
+      "price": 7000.0,
+      "compare_at_price": null,
+      "currency": "PKR",
+      "category_id": "men",
+      "subcategory": "Sweatshirt",
+      "brand": "Armani Exchange",
+      "color": "Navy Blue",
+      "description": "Product details\nThis sweatshirt is crafted from a bonded jersey fabric that provides a structured yet flexible feel. Designed with a regular fit, it offers a relaxed silhouette for ease of movement while maintaining a clean aesthetic. The stretch cotton blend and streamlined crew neck create a versatile layering piece without a hood. Its interior is lined with pure cotton for comfort, providing a simple and modern look that suits any daily routine.\n• The model is 188 cm tall and is wearing size 48/M (Italian Size)\nRegular-fit sweatshirt in bonded stretch cotton fabric\nCrewneck for easy layering\nFloral print on front and sleeve\nRibbed cuffs for a secure fit\nGraphic detail below back neckline",
+      "variants": [
+        {
+          "size": "XS",
+          "color": "Navy Blue",
+          "stock": 0,
+          "source_available": false,
+          "source_variant_id": "48567524491470",
+          "sku": "SKU-31439"
+        },
+        {
+          "size": "S",
+          "color": "Navy Blue",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567524524238",
+          "sku": "SKU-31440"
+        },
+        {
+          "size": "M",
+          "color": "Navy Blue",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567524557006",
+          "sku": "SKU-31441"
+        },
+        {
+          "size": "L",
+          "color": "Navy Blue",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567524589774",
+          "sku": "SKU-31442"
+        },
+        {
+          "size": "XL",
+          "color": "Navy Blue",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567524622542",
+          "sku": "SKU-31443"
+        },
+        {
+          "size": "XXL",
+          "color": "Navy Blue",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567524655310",
+          "sku": "SKU-31444"
+        }
+      ],
+      "images": [
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/XM002804_AF10818_UB101_F_FW2026.jpg?v=1795686041",
+          "source_id": "40947551764686",
+          "local_path": "tmp/justoriginal-originals/8866418589902/40947551764686.jpg",
+          "width": 1024,
+          "height": 1280
+        },
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/XM002804_AF10818_UB101_E_FW2026.jpg?v=1795686100",
+          "source_id": "40947567263950",
+          "local_path": "tmp/justoriginal-originals/8866418589902/40947567263950.jpg",
+          "width": 1024,
+          "height": 1280
+        },
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/XM002804_AF10818_UB101_D_FW2026.jpg?v=1795686053",
+          "source_id": "40947554287822",
+          "local_path": "tmp/justoriginal-originals/8866418589902/40947554287822.jpg",
+          "width": 1024,
+          "height": 1280
+        },
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/XM002804_AF10818_UB101_A_FW2026.jpg?v=1795686110",
+          "source_id": "40947570573518",
+          "local_path": "tmp/justoriginal-originals/8866418589902/40947570573518.jpg",
+          "width": 1024,
+          "height": 1280
+        },
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/XM002804_AF10818_UB101_C_FW2026.jpg?v=1795686216",
+          "source_id": "40947595247822",
+          "local_path": "tmp/justoriginal-originals/8866418589902/40947595247822.jpg",
+          "width": 1024,
+          "height": 1280
+        }
+      ]
+    },
+    {
+      "source_id": "8866418819278",
+      "source_url": "https://justoriginal.shop/products/armani-exchange-sweatshirt-in-bonded-stretch-cotton-creem-white",
+      "name": "Armani Exchange sweatshirt in bonded stretch cotton Creem White",
+      "slug": "armani-exchange-sweatshirt-in-bonded-stretch-cotton-creem-white",
+      "existing_slug": null,
+      "price": 7000.0,
+      "compare_at_price": null,
+      "currency": "PKR",
+      "category_id": "men",
+      "subcategory": "Sweatshirt",
+      "brand": "Armani Exchange",
+      "color": "Creem White",
+      "description": "Upgrade your casual wardrobe with the Armani Exchange Bonded Stretch Cotton Sweatshirt in Cream White. Crafted from premium bonded stretch cotton, this sweatshirt offers a soft feel, comfortable fit, and excellent flexibility. Featuring a clean, modern design with signature Armani Exchange branding, it delivers a perfect balance of sporty elegance and everyday style. Ideal for casual outings, relaxed weekends, and effortless layering.\nProduct Features:\n• Premium bonded stretch cotton fabric\n• Soft, comfortable, and flexible material\n• Classic crew-neck design\n• Signature Armani Exchange branding\n• Ribbed neckline, cuffs, and hem\n• Modern and versatile style\n• Colour: Cream White",
+      "variants": [
+        {
+          "size": "XS",
+          "color": "Creem White",
+          "stock": 0,
+          "source_available": false,
+          "source_variant_id": "48567524884686",
+          "sku": "SKU-31445"
+        },
+        {
+          "size": "S",
+          "color": "Creem White",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567524917454",
+          "sku": "SKU-31446"
+        },
+        {
+          "size": "M",
+          "color": "Creem White",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567524950222",
+          "sku": "SKU-31447"
+        },
+        {
+          "size": "L",
+          "color": "Creem White",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567524982990",
+          "sku": "SKU-31448"
+        },
+        {
+          "size": "XL",
+          "color": "Creem White",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567525015758",
+          "sku": "SKU-31449"
+        },
+        {
+          "size": "XXL",
+          "color": "Creem White",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567525048526",
+          "sku": "SKU-31450"
+        }
+      ],
+      "images": [
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/cdn-1.debijenkorf.webp?v=1795686648",
+          "source_id": "40947655868622",
+          "local_path": "tmp/justoriginal-originals/8866418819278/40947655868622.webp",
+          "width": 1107,
+          "height": 1528
+        },
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/cdn-1.debijenkorf_977e2539-f1b0-4b3d-9745-a64fe01b6807.webp?v=1795686656",
+          "source_id": "40947658260686",
+          "local_path": "tmp/justoriginal-originals/8866418819278/40947658260686.webp",
+          "width": 1108,
+          "height": 1528
+        },
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/cdn-1.debijenkorf_3caf7e3e-42c2-4d59-87df-dcc4ca10b9d8.webp?v=1795686663",
+          "source_id": "40947660062926",
+          "local_path": "tmp/justoriginal-originals/8866418819278/40947660062926.webp",
+          "width": 1108,
+          "height": 1528
+        }
+      ]
+    },
+    {
+      "source_id": "8866419048654",
+      "source_url": "https://justoriginal.shop/products/armani-exchange-sweatshirt-in-bonded-stretch-cotton-brown",
+      "name": "Armani Exchange sweatshirt in bonded stretch cotton Brown",
+      "slug": "armani-exchange-sweatshirt-in-bonded-stretch-cotton-brown",
+      "existing_slug": null,
+      "price": 7000.0,
+      "compare_at_price": null,
+      "currency": "PKR",
+      "category_id": "men",
+      "subcategory": "Sweatshirt",
+      "brand": "Armani Exchange",
+      "color": "Brown",
+      "description": "Elevate your everyday style with the Armani Exchange Sweatshirt in Bonded Stretch Cotton in Brown. Crafted from premium bonded stretch cotton, this sweatshirt offers a soft feel, comfortable flexibility, and a refined appearance. Featuring a modern design with a clean silhouette, it combines contemporary fashion with everyday practicality. Perfect for effortless casual styling, this versatile piece brings signature Armani Exchange sophistication to your wardrobe.\nProduct Features:\n• Premium bonded stretch cotton fabric\n• Soft and comfortable feel\n• Stretch construction for enhanced flexibility\n• Modern and stylish design\n• Classic crew neckline\n• Ribbed cuffs and hem\n• Versatile brown colour\n• Ideal for casual and everyday wear",
+      "variants": [
+        {
+          "size": "XS",
+          "color": "Brown",
+          "stock": 0,
+          "source_available": false,
+          "source_variant_id": "48567525277902",
+          "sku": "SKU-31451"
+        },
+        {
+          "size": "S",
+          "color": "Brown",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567525310670",
+          "sku": "SKU-31452"
+        },
+        {
+          "size": "M",
+          "color": "Brown",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567525343438",
+          "sku": "SKU-31453"
+        },
+        {
+          "size": "L",
+          "color": "Brown",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567525376206",
+          "sku": "SKU-31454"
+        },
+        {
+          "size": "XL",
+          "color": "Brown",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567525408974",
+          "sku": "SKU-31455"
+        },
+        {
+          "size": "XXL",
+          "color": "Brown",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567525441742",
+          "sku": "SKU-31456"
+        }
+      ],
+      "images": [
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/734e2099-5c7b-40a9-baca-71c9b7901237.jpg?v=1795719338",
+          "source_id": "40950624190670",
+          "local_path": "tmp/justoriginal-originals/8866419048654/40950624190670.jpg",
+          "width": 1254,
+          "height": 1254
+        },
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/f2fa0809-3b70-4fb5-98ad-97e94eda174d.jpg?v=1795719316",
+          "source_id": "40950624026830",
+          "local_path": "tmp/justoriginal-originals/8866419048654/40950624026830.jpg",
+          "width": 1199,
+          "height": 1312
+        },
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/8ee6afe8-8200-4700-b9ba-f14570806b04.jpg?v=1795719323",
+          "source_id": "40950624059598",
+          "local_path": "tmp/justoriginal-originals/8866419048654/40950624059598.jpg",
+          "width": 1199,
+          "height": 1312
+        },
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/d3bc9a80-7376-4931-85d4-e63c9ec6eaa3.jpg?v=1795719327",
+          "source_id": "40950624092366",
+          "local_path": "tmp/justoriginal-originals/8866419048654/40950624092366.jpg",
+          "width": 1199,
+          "height": 1312
+        },
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/bb0f62a4-8088-4429-9fa0-bc48f3771cde.jpg?v=1795719334",
+          "source_id": "40950624125134",
+          "local_path": "tmp/justoriginal-originals/8866419048654/40950624125134.jpg",
+          "width": 1254,
+          "height": 1254
+        }
+      ]
+    },
+    {
+      "source_id": "8866419441870",
+      "source_url": "https://justoriginal.shop/products/emporio-armani-mens-logo-crewneck-sweatshirt-black",
+      "name": "Emporio Armani Men's Logo Crewneck Sweatshirt Black",
+      "slug": "emporio-armani-mens-logo-crewneck-sweatshirt-black",
+      "existing_slug": null,
+      "price": 7000.0,
+      "compare_at_price": null,
+      "currency": "PKR",
+      "category_id": "men",
+      "subcategory": "Sweatshirt",
+      "brand": "Emporio Armani",
+      "color": "Black",
+      "description": "Elevate your everyday style with the Emporio Armani Men's Logo Crewneck Sweatshirt in Black. Designed with a contemporary silhouette, this sweatshirt combines premium comfort with timeless sophistication. Featuring signature Emporio Armani logo detailing, it adds a refined designer touch to your casual wardrobe. Crafted for a comfortable fit, it is perfect for everyday wear, casual outings, and effortless layering.\nProduct Features:\n• Premium-quality fabric\n• Classic crewneck design\n• Signature Emporio Armani logo detailing\n• Comfortable and relaxed fit\n• Ribbed neckline, cuffs, and hem\n• Soft and comfortable feel\n• Versatile and stylish design\n• Colour: Black",
+      "variants": [
+        {
+          "size": "XS",
+          "color": "Black",
+          "stock": 0,
+          "source_available": false,
+          "source_variant_id": "48567526031566",
+          "sku": "SKU-31463"
+        },
+        {
+          "size": "S",
+          "color": "Black",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567526064334",
+          "sku": "SKU-31464"
+        },
+        {
+          "size": "M",
+          "color": "Black",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567526097102",
+          "sku": "SKU-31465"
+        },
+        {
+          "size": "L",
+          "color": "Black",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567526129870",
+          "sku": "SKU-31466"
+        },
+        {
+          "size": "XL",
+          "color": "Black",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567526162638",
+          "sku": "SKU-31467"
+        },
+        {
+          "size": "XXL",
+          "color": "Black",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567526195406",
+          "sku": "SKU-31468"
+        }
+      ],
+      "images": [
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/fa804cc4-e25f-4a98-b315-118d80bf1210.jpg?v=1795689559",
+          "source_id": "40948507148494",
+          "local_path": "tmp/justoriginal-originals/8866419441870/40948507148494.jpg",
+          "width": 1254,
+          "height": 1254
+        },
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/68f6f0b8-1504-406f-8b80-a7a976265e0d.jpg?v=1795689534",
+          "source_id": "40948505149646",
+          "local_path": "tmp/justoriginal-originals/8866419441870/40948505149646.jpg",
+          "width": 1086,
+          "height": 1448
+        },
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/22ad52c7-e35b-488d-8a51-cce8a08e269b.jpg?v=1795689541",
+          "source_id": "40948505182414",
+          "local_path": "tmp/justoriginal-originals/8866419441870/40948505182414.jpg",
+          "width": 1086,
+          "height": 1448
+        },
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/9f6eb940-173d-45da-9c94-92060cfe2e4c.jpg?v=1795689548",
+          "source_id": "40948505542862",
+          "local_path": "tmp/justoriginal-originals/8866419441870/40948505542862.jpg",
+          "width": 1086,
+          "height": 1448
+        },
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/efadf308-89e6-4ac1-87f3-f9121c66fbf1.jpg?v=1795689554",
+          "source_id": "40948506460366",
+          "local_path": "tmp/justoriginal-originals/8866419441870/40948506460366.jpg",
+          "width": 1254,
+          "height": 1254
+        }
+      ]
+    },
+    {
+      "source_id": "8866419671246",
+      "source_url": "https://justoriginal.shop/products/emporio-armani-mens-logo-crewneck-sweatshirt-navy-blue",
+      "name": "Emporio Armani Men's Logo Crewneck Sweatshirt Navy Blue",
+      "slug": "emporio-armani-mens-logo-crewneck-sweatshirt-navy-blue",
+      "existing_slug": null,
+      "price": 7000.0,
+      "compare_at_price": null,
+      "currency": "PKR",
+      "category_id": "men",
+      "subcategory": "Sweatshirt",
+      "brand": "Emporio Armani",
+      "color": "Navy Blue",
+      "description": "Refresh your casual wardrobe with the Emporio Armani Men's Logo Crewneck Sweatshirt in Navy Blue. Designed with a timeless silhouette, this sweatshirt combines everyday comfort with sophisticated designer style. Featuring signature Emporio Armani logo detailing, it adds a premium touch to your look. Crafted from soft, comfortable fabric, it is perfect for casual outings, relaxed weekends, and effortless everyday styling.\nProduct Features:\n• Premium-quality fabric\n• Classic crewneck design\n• Signature Emporio Armani logo detailing\n• Comfortable and relaxed fit\n• Ribbed neckline, cuffs, and hem\n• Soft and breathable feel\n• Stylish and versatile design\n• Colour: Navy Blue",
+      "variants": [
+        {
+          "size": "XS",
+          "color": "Navy Blue",
+          "stock": 0,
+          "source_available": false,
+          "source_variant_id": "48567526424782",
+          "sku": "SKU-31469"
+        },
+        {
+          "size": "S",
+          "color": "Navy Blue",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567526457550",
+          "sku": "SKU-31470"
+        },
+        {
+          "size": "M",
+          "color": "Navy Blue",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567526490318",
+          "sku": "SKU-31471"
+        },
+        {
+          "size": "L",
+          "color": "Navy Blue",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567526523086",
+          "sku": "SKU-31472"
+        },
+        {
+          "size": "XL",
+          "color": "Navy Blue",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567526555854",
+          "sku": "SKU-31473"
+        },
+        {
+          "size": "XXL",
+          "color": "Navy Blue",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567526588622",
+          "sku": "SKU-31474"
+        }
+      ],
+      "images": [
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/ff9be2e1-b416-420f-9ed4-40cd3f342648.jpg?v=1795690000",
+          "source_id": "40948619346126",
+          "local_path": "tmp/justoriginal-originals/8866419671246/40948619346126.jpg",
+          "width": 1254,
+          "height": 1254
+        },
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/a488d827-78d0-44a4-98d8-f6ef0f78d170.jpg?v=1795689918",
+          "source_id": "40948588085454",
+          "local_path": "tmp/justoriginal-originals/8866419671246/40948588085454.jpg",
+          "width": 1086,
+          "height": 1448
+        },
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/fdcb968b-e547-41a2-989e-51351835eb77.jpg?v=1795689965",
+          "source_id": "40948605681870",
+          "local_path": "tmp/justoriginal-originals/8866419671246/40948605681870.jpg",
+          "width": 1086,
+          "height": 1448
+        },
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/917202d1-6b45-46eb-91e6-966d6dc9805f.jpg?v=1795689974",
+          "source_id": "40948609253582",
+          "local_path": "tmp/justoriginal-originals/8866419671246/40948609253582.jpg",
+          "width": 1086,
+          "height": 1448
+        },
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/6bc9eba9-7a73-4eb0-905e-3d29b095b431.jpg?v=1795689982",
+          "source_id": "40948612530382",
+          "local_path": "tmp/justoriginal-originals/8866419671246/40948612530382.jpg",
+          "width": 1254,
+          "height": 1254
+        }
+      ]
+    },
+    {
+      "source_id": "8866419310798",
+      "source_url": "https://justoriginal.shop/products/emporio-armani-mens-logo-crewneck-sweatshirt-white",
+      "name": "Emporio Armani Men's Logo Crewneck Sweatshirt White",
+      "slug": "emporio-armani-mens-logo-crewneck-sweatshirt-white",
+      "existing_slug": null,
+      "price": 7000.0,
+      "compare_at_price": null,
+      "currency": "PKR",
+      "category_id": "men",
+      "subcategory": "Sweatshirt",
+      "brand": "Emporio Armani",
+      "color": "White",
+      "description": "Elevate your everyday look with the Emporio Armani Men's Logo Crewneck Sweatshirt in White. Designed to deliver timeless style and everyday comfort, this sweatshirt features signature Emporio Armani logo detailing that adds a refined designer touch. Crafted from soft, comfortable fabric, it offers a versatile look that pairs effortlessly with jeans, trousers, or joggers. Perfect for casual outings, relaxed weekends, and everyday wear.\nProduct Features:\n• Premium-quality fabric\n• Classic crewneck design\n• Signature Emporio Armani logo detailing\n• Comfortable fit\n• Ribbed neckline, cuffs, and hem\n• Soft and comfortable feel\n• Timeless and versatile design\n• Colour: White",
+      "variants": [
+        {
+          "size": "XS",
+          "color": "White",
+          "stock": 0,
+          "source_available": false,
+          "source_variant_id": "48567525736654",
+          "sku": "SKU-31457"
+        },
+        {
+          "size": "S",
+          "color": "White",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567525769422",
+          "sku": "SKU-31458"
+        },
+        {
+          "size": "M",
+          "color": "White",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567525802190",
+          "sku": "SKU-31459"
+        },
+        {
+          "size": "L",
+          "color": "White",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567525834958",
+          "sku": "SKU-31460"
+        },
+        {
+          "size": "XL",
+          "color": "White",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567525867726",
+          "sku": "SKU-31461"
+        },
+        {
+          "size": "XXL",
+          "color": "White",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567525900494",
+          "sku": "SKU-31462"
+        }
+      ],
+      "images": [
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/f04400a2-a70d-4255-bbfa-ac1d623ecbdd.jpg?v=1795691107",
+          "source_id": "40948952137934",
+          "local_path": "tmp/justoriginal-originals/8866419310798/40948952137934.jpg",
+          "width": 1254,
+          "height": 1254
+        },
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/59b9fab2-52aa-44b5-a43f-8d2067f6e78e.jpg?v=1795691027",
+          "source_id": "40948934967502",
+          "local_path": "tmp/justoriginal-originals/8866419310798/40948934967502.jpg",
+          "width": 1086,
+          "height": 1448
+        },
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/8eab875c-2d29-492c-8901-5b7d015ba8b3.jpg?v=1795691089",
+          "source_id": "40948948173006",
+          "local_path": "tmp/justoriginal-originals/8866419310798/40948948173006.jpg",
+          "width": 1086,
+          "height": 1448
+        },
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/0a6b6989-5b1d-4930-a1f8-ea129c73113a.jpg?v=1795691095",
+          "source_id": "40948949680334",
+          "local_path": "tmp/justoriginal-originals/8866419310798/40948949680334.jpg",
+          "width": 1086,
+          "height": 1448
+        },
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/e32ade6f-3d37-4d8b-a08a-017312b1f11e.jpg?v=1795691101",
+          "source_id": "40948951220430",
+          "local_path": "tmp/justoriginal-originals/8866419310798/40948951220430.jpg",
+          "width": 1254,
+          "height": 1254
+        }
+      ]
+    },
+    {
+      "source_id": "8866419966158",
+      "source_url": "https://justoriginal.shop/products/tommy-hilfiger-flag-logo-brushed-back-raglan-sweatshirt-off-white",
+      "name": "Tommy Hilfiger Flag Logo Brushed-Back Raglan Sweatshirt Off White",
+      "slug": "tommy-hilfiger-flag-logo-brushed-back-raglan-sweatshirt-off-white",
+      "existing_slug": null,
+      "price": 6000.0,
+      "compare_at_price": null,
+      "currency": "PKR",
+      "category_id": "men",
+      "subcategory": "Sweatshirt",
+      "brand": "Tommy Hilfiger",
+      "color": "Off White",
+      "description": "Refresh your casual wardrobe with the Tommy Hilfiger Flag Logo Brushed-Back Raglan Sweatshirt in Off White. Crafted with soft brushed-back fabric, this sweatshirt offers exceptional comfort and a cosy feel. Featuring the iconic Tommy Hilfiger flag logo and classic raglan sleeves, it combines sporty appeal with timeless designer style. Its versatile design makes it perfect for everyday wear, casual outings, and relaxed weekends.\nProduct Features:\n• Soft brushed-back fabric\n• Classic raglan sleeve design\n• Signature Tommy Hilfiger flag logo\n• Comfortable and relaxed fit\n• Classic crewneck neckline\n• Ribbed cuffs and hem\n• Soft and cosy interior\n• Colour: Off White",
+      "variants": [
+        {
+          "size": "XS",
+          "color": "Off White",
+          "stock": 0,
+          "source_available": false,
+          "source_variant_id": "48567526916302",
+          "sku": "SKU-31475"
+        },
+        {
+          "size": "S",
+          "color": "Off White",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567526949070",
+          "sku": "SKU-31476"
+        },
+        {
+          "size": "M",
+          "color": "Off White",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567526981838",
+          "sku": "SKU-31477"
+        },
+        {
+          "size": "L",
+          "color": "Off White",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567527014606",
+          "sku": "SKU-31478"
+        },
+        {
+          "size": "XL",
+          "color": "Off White",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567527047374",
+          "sku": "SKU-31479"
+        },
+        {
+          "size": "XXL",
+          "color": "Off White",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567527080142",
+          "sku": "SKU-31480"
+        }
+      ],
+      "images": [
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/XM07659_AE3_main.webp?v=1795691568",
+          "source_id": "40949198913742",
+          "local_path": "tmp/justoriginal-originals/8866419966158/40949198913742.webp",
+          "width": 1308,
+          "height": 1745
+        }
+      ]
+    },
+    {
+      "source_id": "8866420195534",
+      "source_url": "https://justoriginal.shop/products/tommy-hilfiger-flag-logo-brushed-back-raglan-sweatshirt-brown",
+      "name": "Tommy Hilfiger Flag Logo Brushed-Back Raglan Sweatshirt Brown",
+      "slug": "tommy-hilfiger-flag-logo-brushed-back-raglan-sweatshirt-brown",
+      "existing_slug": null,
+      "price": 6000.0,
+      "compare_at_price": null,
+      "currency": "PKR",
+      "category_id": "men",
+      "subcategory": "Sweatshirt",
+      "brand": "Tommy Hilfiger",
+      "color": "Brown",
+      "description": "Upgrade your casual wardrobe with the Tommy Hilfiger Flag Logo Brushed-Back Raglan Sweatshirt in Brown. Crafted from soft, comfortable fabric with a brushed-back interior, this sweatshirt offers a cosy feel and lasting comfort. Featuring a classic raglan sleeve design, a signature Tommy Hilfiger flag logo, and a timeless silhouette, it delivers a perfect blend of sporty style and everyday sophistication.\nProduct Features:\n• Soft brushed-back fabric for enhanced comfort\n• Signature Tommy Hilfiger flag logo\n• Classic raglan sleeve design\n• Ribbed crew neckline, cuffs, and hem\n• Comfortable fit for everyday wear\n• Premium brown colour\n• Ideal for casual and relaxed styling",
+      "variants": [
+        {
+          "size": "XS",
+          "color": "Brown",
+          "stock": 0,
+          "source_available": false,
+          "source_variant_id": "48567527309518",
+          "sku": "SKU-31481"
+        },
+        {
+          "size": "S",
+          "color": "Brown",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567527342286",
+          "sku": "SKU-31482"
+        },
+        {
+          "size": "M",
+          "color": "Brown",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567527375054",
+          "sku": "SKU-31483"
+        },
+        {
+          "size": "L",
+          "color": "Brown",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567527407822",
+          "sku": "SKU-31484"
+        },
+        {
+          "size": "XL",
+          "color": "Brown",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567527440590",
+          "sku": "SKU-31485"
+        },
+        {
+          "size": "XXL",
+          "color": "Brown",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567527473358",
+          "sku": "SKU-31486"
+        }
+      ],
+      "images": [
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/9cb1f3d4-f807-46cf-8795-09d6b0158c1e.jpg?v=1795718953",
+          "source_id": "40950616654030",
+          "local_path": "tmp/justoriginal-originals/8866420195534/40950616654030.jpg",
+          "width": 1086,
+          "height": 1448
+        },
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/c061562d-973b-4d60-8ab2-098c18e7cb06.jpg?v=1795718984",
+          "source_id": "40950616981710",
+          "local_path": "tmp/justoriginal-originals/8866420195534/40950616981710.jpg",
+          "width": 1086,
+          "height": 1448
+        },
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/f7dafe68-816a-4690-b3e9-1e40cbb52747.jpg?v=1795718993",
+          "source_id": "40950617014478",
+          "local_path": "tmp/justoriginal-originals/8866420195534/40950617014478.jpg",
+          "width": 1254,
+          "height": 1254
+        },
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/38784087-b239-4cf5-a42d-3853bacdfd3a.jpg?v=1795718999",
+          "source_id": "40950617047246",
+          "local_path": "tmp/justoriginal-originals/8866420195534/40950617047246.jpg",
+          "width": 1086,
+          "height": 1448
+        }
+      ]
+    },
+    {
+      "source_id": "8866420588750",
+      "source_url": "https://justoriginal.shop/products/tommy-hilfiger-flag-logo-brushed-back-raglan-sweatshirt-charcoal-grey",
+      "name": "Tommy Hilfiger Flag Logo Brushed-Back Raglan Sweatshirt Charcoal Grey",
+      "slug": "tommy-hilfiger-flag-logo-brushed-back-raglan-sweatshirt-charcoal-grey",
+      "existing_slug": null,
+      "price": 6000.0,
+      "compare_at_price": null,
+      "currency": "PKR",
+      "category_id": "men",
+      "subcategory": "Sweatshirt",
+      "brand": "Tommy Hilfiger",
+      "color": "Charcoal Grey",
+      "description": "Add a touch of timeless style to your wardrobe with the Tommy Hilfiger Flag Logo Brushed-Back Raglan Sweatshirt in Charcoal Grey. Crafted from soft, premium-quality fabric with a brushed-back interior, it provides exceptional comfort and warmth. Featuring a classic raglan sleeve design and the iconic Tommy Hilfiger flag logo, this sweatshirt combines sporty appeal with effortless everyday style.\nProduct Features:\n• Soft brushed-back fabric for a cosy feel\n• Signature Tommy Hilfiger flag logo\n• Classic raglan sleeve construction\n• Ribbed crew neckline, cuffs, and hem\n• Comfortable fit for everyday wear\n• Versatile charcoal grey colour\n• Perfect for casual and smart-casual styling",
+      "variants": [
+        {
+          "size": "XS",
+          "color": "Charcoal Grey",
+          "stock": 0,
+          "source_available": false,
+          "source_variant_id": "48567528227022",
+          "sku": "SKU-31487"
+        },
+        {
+          "size": "S",
+          "color": "Charcoal Grey",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567528259790",
+          "sku": "SKU-31488"
+        },
+        {
+          "size": "M",
+          "color": "Charcoal Grey",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567528292558",
+          "sku": "SKU-31489"
+        },
+        {
+          "size": "L",
+          "color": "Charcoal Grey",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567528325326",
+          "sku": "SKU-31490"
+        },
+        {
+          "size": "XL",
+          "color": "Charcoal Grey",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567528358094",
+          "sku": "SKU-31491"
+        },
+        {
+          "size": "XXL",
+          "color": "Charcoal Grey",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567528390862",
+          "sku": "SKU-31492"
+        }
+      ],
+      "images": [
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/a5e87a61-adf7-441b-bea9-3c53930803e1.jpg?v=1795719201",
+          "source_id": "40950619668686",
+          "local_path": "tmp/justoriginal-originals/8866420588750/40950619668686.jpg",
+          "width": 1254,
+          "height": 1254
+        },
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/37adad6e-fdca-4513-9d85-e596fb22e9ab.jpg?v=1795719169",
+          "source_id": "40950619472078",
+          "local_path": "tmp/justoriginal-originals/8866420588750/40950619472078.jpg",
+          "width": 1086,
+          "height": 1448
+        },
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/3fd215ba-2b84-45b4-81b8-ffd9fc5fe57c.jpg?v=1795719182",
+          "source_id": "40950619537614",
+          "local_path": "tmp/justoriginal-originals/8866420588750/40950619537614.jpg",
+          "width": 1086,
+          "height": 1448
+        },
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/8c839b37-02eb-48cb-a462-13fd9f847337.jpg?v=1795719189",
+          "source_id": "40950619570382",
+          "local_path": "tmp/justoriginal-originals/8866420588750/40950619570382.jpg",
+          "width": 1086,
+          "height": 1448
+        },
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/cfd4f6df-ff73-4843-8c72-d3af7720686e.jpg?v=1795719196",
+          "source_id": "40950619635918",
+          "local_path": "tmp/justoriginal-originals/8866420588750/40950619635918.jpg",
+          "width": 1254,
+          "height": 1254
+        }
+      ]
+    },
+    {
+      "source_id": "8855645323470",
+      "source_url": "https://justoriginal.shop/products/armani-exchange-printed-fleece-hoodie-mehroon",
+      "name": "Armani Exchange Printed Fleece Hoodie Mehroon",
+      "slug": "armani-exchange-printed-fleece-hoodie-mehroon",
+      "existing_slug": "armani-exchange-printed-fleece-hoodie-maroon",
+      "price": 7500.0,
+      "compare_at_price": null,
+      "currency": "PKR",
+      "category_id": "men",
+      "subcategory": "Hoodie",
+      "brand": "Armani Exchange",
+      "color": "Mehroon",
+      "description": "Make a bold style statement with the Armani Exchange Printed Fleece Hoodie in Maroon. Designed to combine modern fashion with everyday comfort, this hoodie features a soft fleece construction that provides warmth and a cozy feel. The signature Armani Exchange printed branding adds a distinctive touch, while its classic pullover silhouette offers a relaxed and versatile look. Perfect for casual outings, weekend wear, and everyday styling.\nProduct Features:\n• Premium fleece fabric for enhanced comfort.\n• Soft and warm interior.\n• Signature Armani Exchange printed branding.\n• Adjustable drawstring hood.\n• Classic pullover design.\n• Ribbed cuffs and hem for a comfortable fit.\n• Spacious kangaroo pocket.\n• Rich maroon colour.\n• Ideal for casual and everyday wear.\nSpecifications:\n• Brand: Armani Exchange\n• Product Type: Hoodie\n• Collection: Printed Fleece\n• Colour: Maroon\n• Style: Pullover\n• Neckline: Hooded\n• Sleeves: Long Sleeves\n• Fit: Regular Fit\n• Season: Autumn / Winter",
+      "variants": [
+        {
+          "size": "S",
+          "color": "Mehroon",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48519204274382",
+          "sku": "SKU-31310"
+        },
+        {
+          "size": "M",
+          "color": "Mehroon",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48519204307150",
+          "sku": "SKU-31311"
+        },
+        {
+          "size": "L",
+          "color": "Mehroon",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48519204339918",
+          "sku": "SKU-31312"
+        },
+        {
+          "size": "XL",
+          "color": "Mehroon",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48519204372686",
+          "sku": "SKU-31313"
+        },
+        {
+          "size": "XXL",
+          "color": "Mehroon",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48519204405454",
+          "sku": "SKU-31314"
+        }
+      ],
+      "images": [
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/71fab27b-6ec5-48fe-9650-681bdce2d8e9.jpg?v=1794381418",
+          "source_id": "40863760089294",
+          "local_path": "tmp/justoriginal-originals/8855645323470/40863760089294.jpg",
+          "width": 1122,
+          "height": 1402
+        },
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/74de246e-c7d5-4aa1-8275-358ead87651a.jpg?v=1794381407",
+          "source_id": "40863759794382",
+          "local_path": "tmp/justoriginal-originals/8855645323470/40863759794382.jpg",
+          "width": 1024,
+          "height": 1536
+        },
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/eeb87e6d-4b0f-4a8d-87b8-c9082f120bfb.jpg?v=1794381413",
+          "source_id": "40863760056526",
+          "local_path": "tmp/justoriginal-originals/8855645323470/40863760056526.jpg",
+          "width": 1199,
+          "height": 1312
+        }
+      ]
+    },
+    {
+      "source_id": "8866422194382",
+      "source_url": "https://justoriginal.shop/products/ralph-lauren-suede-jacket-white",
+      "name": "Ralph Lauren Suede Jacket White",
+      "slug": "ralph-lauren-suede-jacket-white",
+      "existing_slug": null,
+      "price": 29950.0,
+      "compare_at_price": null,
+      "currency": "PKR",
+      "category_id": "men",
+      "subcategory": "Jacket",
+      "brand": "Ralph Lauren",
+      "color": "White",
+      "description": "Elevate your outerwear collection with the Ralph Lauren Suede Jacket in White, a sophisticated blend of timeless elegance and contemporary style. Featuring a premium suede-textured finish, this jacket delivers a luxurious appearance with a refined touch. Its clean white colour and classic silhouette create a versatile look that complements both casual and smart-casual outfits. Designed for effortless styling, this jacket brings understated sophistication and modern appeal to any wardrobe.\nProduct Features:\n• Premium suede finish for a luxurious look\n• Elegant white colour\n• Classic and timeless design\n• Refined detailing for a sophisticated appearance\n• Stylish and versatile silhouette\n• Easy to pair with casual and smart-casual outfits\n• Ideal for layering and seasonal styling",
+      "variants": [
+        {
+          "size": "XS",
+          "color": "White",
+          "stock": 0,
+          "source_available": false,
+          "source_variant_id": "48567530848462",
+          "sku": "SKU-31523"
+        },
+        {
+          "size": "S",
+          "color": "White",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567530881230",
+          "sku": "SKU-31524"
+        },
+        {
+          "size": "M",
+          "color": "White",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567530913998",
+          "sku": "SKU-31525"
+        },
+        {
+          "size": "L",
+          "color": "White",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567530946766",
+          "sku": "SKU-31526"
+        },
+        {
+          "size": "XL",
+          "color": "White",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567530979534",
+          "sku": "SKU-31527"
+        },
+        {
+          "size": "XXL",
+          "color": "White",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567531012302",
+          "sku": "SKU-31528"
+        }
+      ],
+      "images": [
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/library-B4638D43-D385-4209-964E-478EB64CB2C8-L0-001.png?v=1795720676",
+          "source_id": "40950650568910",
+          "local_path": "tmp/justoriginal-originals/8866422194382/40950650568910.png",
+          "width": 1118,
+          "height": 1407
+        },
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/library-A9F2B9E6-9939-41F8-831D-49C3A7753DFB-L0-001.png?v=1795720188",
+          "source_id": "40950638772430",
+          "local_path": "tmp/justoriginal-originals/8866422194382/40950638772430.png",
+          "width": 1118,
+          "height": 1407
+        },
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/library-27C00759-3B2A-4592-954D-C02EB467BA8E-L0-001.png?v=1795720677",
+          "source_id": "40950650601678",
+          "local_path": "tmp/justoriginal-originals/8866422194382/40950650601678.png",
+          "width": 1118,
+          "height": 1407
+        }
+      ]
+    },
+    {
+      "source_id": "8866421899470",
+      "source_url": "https://justoriginal.shop/products/ralph-lauren-suede-jacket-black",
+      "name": "Ralph Lauren Suede Jacket Black",
+      "slug": "ralph-lauren-suede-jacket-black",
+      "existing_slug": null,
+      "price": 29950.0,
+      "compare_at_price": null,
+      "currency": "PKR",
+      "category_id": "men",
+      "subcategory": "Jacket",
+      "brand": "Ralph Lauren",
+      "color": "Black",
+      "description": "Discover timeless sophistication with the Ralph Lauren Suede Jacket in Black. Designed to deliver a perfect balance of luxury and everyday versatility, this jacket features a premium suede-textured finish that adds a refined touch to your outerwear collection. Its sleek silhouette, classic styling, and elegant black colour create a sophisticated look suitable for various occasions. Whether paired with denim or tailored trousers, this jacket offers effortless style and understated elegance.\nProduct Features:\n• Premium suede finish with a luxurious texture\n• Classic black colour for a refined appearance\n• Timeless and sophisticated design\n• Elegant silhouette with attention to detail\n• Comfortable and versatile styling\n• Suitable for casual and smart-casual occasions\n• Perfect for layering and seasonal wear",
+      "variants": [
+        {
+          "size": "XS",
+          "color": "Black",
+          "stock": 0,
+          "source_available": false,
+          "source_variant_id": "48567530389710",
+          "sku": "SKU-31517"
+        },
+        {
+          "size": "S",
+          "color": "Black",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567530422478",
+          "sku": "SKU-31518"
+        },
+        {
+          "size": "M",
+          "color": "Black",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567530455246",
+          "sku": "SKU-31519"
+        },
+        {
+          "size": "L",
+          "color": "Black",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567530488014",
+          "sku": "SKU-31520"
+        },
+        {
+          "size": "XL",
+          "color": "Black",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567530520782",
+          "sku": "SKU-31521"
+        },
+        {
+          "size": "XXL",
+          "color": "Black",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567530553550",
+          "sku": "SKU-31522"
+        }
+      ],
+      "images": [
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/library-8A11E2D3-11F7-4002-B27A-EFFA6A14471F-L0-001.png?v=1795719765",
+          "source_id": "40950634676430",
+          "local_path": "tmp/justoriginal-originals/8866421899470/40950634676430.png",
+          "width": 1044,
+          "height": 1507
+        },
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/library-DC990218-2A0D-4326-88D9-CD113990ED57-L0-001.png?v=1795719765",
+          "source_id": "40950634610894",
+          "local_path": "tmp/justoriginal-originals/8866421899470/40950634610894.png",
+          "width": 1119,
+          "height": 1406
+        },
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/library-089FFE2B-B905-44BC-A2C9-3E438B3C0307-L0-001.png?v=1795719766",
+          "source_id": "40950634807502",
+          "local_path": "tmp/justoriginal-originals/8866421899470/40950634807502.png",
+          "width": 1086,
+          "height": 1448
+        }
+      ]
+    },
+    {
+      "source_id": "8866421571790",
+      "source_url": "https://justoriginal.shop/products/ralph-lauren-suede-jacket-rust-brown",
+      "name": "Ralph Lauren Suede Jacket Camel Brown",
+      "slug": "ralph-lauren-suede-jacket-rust-brown",
+      "existing_slug": null,
+      "price": 29950.0,
+      "compare_at_price": null,
+      "currency": "PKR",
+      "category_id": "men",
+      "subcategory": "Jacket",
+      "brand": "Ralph Lauren",
+      "color": "Camel Brown",
+      "description": "Elevate your outerwear collection with the Ralph Lauren Suede Jacket in Camel Brown. Designed with timeless sophistication, this jacket features a luxurious suede finish that adds a refined touch to any outfit. Its classic silhouette, premium detailing, and versatile design make it an ideal choice for both casual and smart-casual styling. Combining effortless elegance with signature Ralph Lauren style, this jacket is a perfect addition to a modern wardrobe.\nProduct Features:\n• Premium suede finish\n• Elegant camel brown colour\n• Classic Ralph Lauren-inspired design\n• Stylish and versatile silhouette\n• Comfortable fit\n• Refined detailing for a sophisticated look\n• Ideal for casual and smart-casual occasions",
+      "variants": [
+        {
+          "size": "XS",
+          "color": "Camel Brown",
+          "stock": 0,
+          "source_available": false,
+          "source_variant_id": "48567529898190",
+          "sku": "SKU-31511"
+        },
+        {
+          "size": "S",
+          "color": "Camel Brown",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567529930958",
+          "sku": "SKU-31512"
+        },
+        {
+          "size": "M",
+          "color": "Camel Brown",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567529963726",
+          "sku": "SKU-31513"
+        },
+        {
+          "size": "L",
+          "color": "Camel Brown",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567529996494",
+          "sku": "SKU-31514"
+        },
+        {
+          "size": "XL",
+          "color": "Camel Brown",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567530029262",
+          "sku": "SKU-31515"
+        },
+        {
+          "size": "XXL",
+          "color": "Camel Brown",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567530062030",
+          "sku": "SKU-31516"
+        }
+      ],
+      "images": [
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/library-08625507-8369-4E35-A5D8-7895D3750512-L0-001.png?v=1795719702",
+          "source_id": "40950629662926",
+          "local_path": "tmp/justoriginal-originals/8866421571790/40950629662926.png",
+          "width": 1119,
+          "height": 1406
+        },
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/library-805B721E-919B-4FE1-8A5A-10882A24E41B-L0-001.png?v=1795719702",
+          "source_id": "40950629630158",
+          "local_path": "tmp/justoriginal-originals/8866421571790/40950629630158.png",
+          "width": 1118,
+          "height": 1407
+        },
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/library-6D411FB1-CF7B-416D-89DF-67BBD9AB6B6F-L0-001.jpg?v=1795719700",
+          "source_id": "40950629597390",
+          "local_path": "tmp/justoriginal-originals/8866421571790/40950629597390.jpg",
+          "width": 800,
+          "height": 1006
+        }
+      ]
+    },
+    {
+      "source_id": "8866421276878",
+      "source_url": "https://justoriginal.shop/products/ralph-lauren-suede-jacket-olive-green",
+      "name": "Ralph Lauren Suede Jacket Olive Green",
+      "slug": "ralph-lauren-suede-jacket-olive-green",
+      "existing_slug": null,
+      "price": 29950.0,
+      "compare_at_price": null,
+      "currency": "PKR",
+      "category_id": "men",
+      "subcategory": "Jacket",
+      "brand": "Ralph Lauren",
+      "color": "Olive Green",
+      "description": "Enhance your outerwear collection with the Ralph Lauren Suede Jacket in Olive Green, combining timeless elegance with contemporary style. Crafted with a premium suede finish, this jacket offers a sophisticated texture and a refined appearance. Designed with a classic silhouette and attention to detail, it delivers effortless versatility and comfortable wear. The rich olive green shade adds a distinctive touch, making it an excellent choice for both casual and smart-casual occasions.\nProduct Features:\n• Premium suede finish for a luxurious look\n• Elegant olive green colour\n• Classic and sophisticated design\n• Refined detailing\n• Comfortable and versatile fit\n• Timeless outerwear silhouette\n• Ideal for casual and smart-casual styling",
+      "variants": [
+        {
+          "size": "XS",
+          "color": "Olive Green",
+          "stock": 0,
+          "source_available": false,
+          "source_variant_id": "48567529439438",
+          "sku": "SKU-31505"
+        },
+        {
+          "size": "S",
+          "color": "Olive Green",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567529472206",
+          "sku": "SKU-31506"
+        },
+        {
+          "size": "M",
+          "color": "Olive Green",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567529504974",
+          "sku": "SKU-31507"
+        },
+        {
+          "size": "L",
+          "color": "Olive Green",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567529537742",
+          "sku": "SKU-31508"
+        },
+        {
+          "size": "XL",
+          "color": "Olive Green",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567529570510",
+          "sku": "SKU-31509"
+        },
+        {
+          "size": "XXL",
+          "color": "Olive Green",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567529603278",
+          "sku": "SKU-31510"
+        }
+      ],
+      "images": [
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/8B00E254-3D32-4BBA-A179-E68A5ACE3FD3.png?v=1795719651",
+          "source_id": "40950629466318",
+          "local_path": "tmp/justoriginal-originals/8866421276878/40950629466318.png",
+          "width": 1118,
+          "height": 1407
+        },
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/44CE02E5-11DC-4848-BF08-347DC82D2C57.png?v=1795719659",
+          "source_id": "40950629499086",
+          "local_path": "tmp/justoriginal-originals/8866421276878/40950629499086.png",
+          "width": 1118,
+          "height": 1407
+        },
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/E875F371-A08B-4BA7-BAC1-E052F95E289D.png?v=1795719661",
+          "source_id": "40950629531854",
+          "local_path": "tmp/justoriginal-originals/8866421276878/40950629531854.png",
+          "width": 1122,
+          "height": 1402
+        }
+      ]
+    },
+    {
+      "source_id": "8866420818126",
+      "source_url": "https://justoriginal.shop/products/ralph-lauren-versity-jacket-cream-white",
+      "name": "Ralph Lauren Versity Jacket Cream White",
+      "slug": "ralph-lauren-versity-jacket-cream-white",
+      "existing_slug": null,
+      "price": 12500.0,
+      "compare_at_price": null,
+      "currency": "PKR",
+      "category_id": "men",
+      "subcategory": "Jacket",
+      "brand": "Ralph Lauren",
+      "color": "Cream White",
+      "description": "Add a touch of timeless American style to your wardrobe with the Ralph Lauren Varsity Jacket in Cream White. Inspired by classic collegiate fashion, this jacket combines a sporty aesthetic with signature Ralph Lauren sophistication. Featuring a stylish varsity-inspired design, it offers a comfortable fit and versatile appeal. Perfect for casual outings, everyday wear, and effortless layering during cooler days.\nProduct Features:\n• Premium-quality fabric\n• Classic varsity-inspired design\n• Signature Ralph Lauren branding\n• Stylish button-front closure\n• Comfortable and relaxed fit\n• Ribbed collar, cuffs, and hem\n• Sporty yet sophisticated look\n• Colour: Cream White",
+      "variants": [
+        {
+          "size": "XS",
+          "color": "Cream White",
+          "stock": 0,
+          "source_available": false,
+          "source_variant_id": "48567528620238",
+          "sku": "SKU-31493"
+        },
+        {
+          "size": "S",
+          "color": "Cream White",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567528653006",
+          "sku": "SKU-31494"
+        },
+        {
+          "size": "M",
+          "color": "Cream White",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567528685774",
+          "sku": "SKU-31495"
+        },
+        {
+          "size": "L",
+          "color": "Cream White",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567528718542",
+          "sku": "SKU-31496"
+        },
+        {
+          "size": "XL",
+          "color": "Cream White",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567528751310",
+          "sku": "SKU-31497"
+        },
+        {
+          "size": "XXL",
+          "color": "Cream White",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567528784078",
+          "sku": "SKU-31498"
+        }
+      ],
+      "images": [
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/1514fb05-3471-4854-8f5b-e7943914720e.jpg?v=1795693450",
+          "source_id": "40949734670542",
+          "local_path": "tmp/justoriginal-originals/8866420818126/40949734670542.jpg",
+          "width": 1254,
+          "height": 1254
+        },
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/361e0a5f-aa39-42ff-8d0c-808d9fd00f57.jpg?v=1795693458",
+          "source_id": "40949736276174",
+          "local_path": "tmp/justoriginal-originals/8866420818126/40949736276174.jpg",
+          "width": 1199,
+          "height": 1312
+        },
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/20dfa420-b893-4236-b318-2f5423cfffc3.jpg?v=1795693467",
+          "source_id": "40949738602702",
+          "local_path": "tmp/justoriginal-originals/8866420818126/40949738602702.jpg",
+          "width": 1199,
+          "height": 1312
+        },
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/db3e4703-eb6f-4df5-85d4-0dcdc9d15b1f.jpg?v=1795693474",
+          "source_id": "40949740372174",
+          "local_path": "tmp/justoriginal-originals/8866420818126/40949740372174.jpg",
+          "width": 1199,
+          "height": 1312
+        },
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/848645f4-f884-4c35-8f93-4acd05ad5d12.jpg?v=1795693481",
+          "source_id": "40949742207182",
+          "local_path": "tmp/justoriginal-originals/8866420818126/40949742207182.jpg",
+          "width": 1254,
+          "height": 1254
+        }
+      ]
+    },
+    {
+      "source_id": "8866421047502",
+      "source_url": "https://justoriginal.shop/products/ralph-lauren-versity-jacket-green",
+      "name": "Ralph Lauren Versity Jacket Green",
+      "slug": "ralph-lauren-versity-jacket-green",
+      "existing_slug": null,
+      "price": 12500.0,
+      "compare_at_price": null,
+      "currency": "PKR",
+      "category_id": "men",
+      "subcategory": "Jacket",
+      "brand": "Ralph Lauren",
+      "color": "Green",
+      "description": "Elevate your outerwear collection with the Ralph Lauren Varsity Jacket in Green. Inspired by classic American collegiate style, this jacket combines a sporty look with timeless Ralph Lauren sophistication. Featuring a stylish varsity-inspired silhouette and signature branding, it offers a perfect balance of comfort and effortless style. Ideal for casual outings, everyday wear, and layering during cooler weather.\nProduct Features:\n• Premium-quality fabric\n• Classic varsity-inspired design\n• Signature Ralph Lauren branding\n• Stylish button-front closure\n• Comfortable and relaxed fit\n• Ribbed collar, cuffs, and hem\n• Sporty and timeless appeal\n• Colour: Green",
+      "variants": [
+        {
+          "size": "XS",
+          "color": "Green",
+          "stock": 0,
+          "source_available": false,
+          "source_variant_id": "48567529046222",
+          "sku": "SKU-31499"
+        },
+        {
+          "size": "S",
+          "color": "Green",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567529078990",
+          "sku": "SKU-31500"
+        },
+        {
+          "size": "M",
+          "color": "Green",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567529111758",
+          "sku": "SKU-31501"
+        },
+        {
+          "size": "L",
+          "color": "Green",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567529144526",
+          "sku": "SKU-31502"
+        },
+        {
+          "size": "XL",
+          "color": "Green",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567529177294",
+          "sku": "SKU-31503"
+        },
+        {
+          "size": "XXL",
+          "color": "Green",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48567529210062",
+          "sku": "SKU-31504"
+        }
+      ],
+      "images": [
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/9a48f6e4-1e13-4e43-9580-b6859adbf1c5.jpg?v=1795693739",
+          "source_id": "40949813379278",
+          "local_path": "tmp/justoriginal-originals/8866421047502/40949813379278.jpg",
+          "width": 1312,
+          "height": 1199
+        },
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/385a8d51-2869-4275-a867-1c05b776f74c.jpg?v=1795693745",
+          "source_id": "40949814821070",
+          "local_path": "tmp/justoriginal-originals/8866421047502/40949814821070.jpg",
+          "width": 1086,
+          "height": 1448
+        },
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/cbf98e09-1e42-4cf5-a9ac-9cc26355e981.jpg?v=1795693798",
+          "source_id": "40949826814158",
+          "local_path": "tmp/justoriginal-originals/8866421047502/40949826814158.jpg",
+          "width": 1199,
+          "height": 1312
+        },
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/fb8a4145-c577-4fc2-8a56-8976d61f6f37.jpg?v=1795693810",
+          "source_id": "40949829632206",
+          "local_path": "tmp/justoriginal-originals/8866421047502/40949829632206.jpg",
+          "width": 1254,
+          "height": 1254
+        }
+      ]
+    },
+    {
+      "source_id": "8855645421774",
+      "source_url": "https://justoriginal.shop/products/lacoste-men-s-zip-up-harrington-jacket-beige",
+      "name": "Lacoste Men`s zip-Up Harrington Jacket Beige",
+      "slug": "lacoste-men-s-zip-up-harrington-jacket-beige",
+      "existing_slug": "lacoste-harrington-jacket-beige",
+      "price": 22000.0,
+      "compare_at_price": null,
+      "currency": "PKR",
+      "category_id": "men",
+      "subcategory": "Jacket",
+      "brand": "Lacoste",
+      "color": "Beige",
+      "description": "Upgrade your outerwear collection with the Lacoste Men's Zip-Up Harrington Jacket in Beige. Designed with a timeless silhouette and modern detailing, this jacket offers a perfect combination of style, comfort, and everyday versatility. Its lightweight construction provides comfortable layering, while the full-zip closure ensures easy wear and a practical fit.\nFeaturing signature Lacoste branding and a clean, sophisticated design, this jacket pairs effortlessly with jeans, chinos, or casual trousers. An ideal choice for smart-casual outfits and everyday styling.\nProduct Features:\n• Premium-quality fabric construction\n• Classic Harrington jacket design\n• Full-length front zip closure\n• Comfortable and lightweight feel\n• Stand-up collar\n• Long sleeves with comfortable cuffs\n• Side pockets for added convenience\n• Signature Lacoste crocodile branding\n• Elegant Beige colour\nSpecifications:\n• Brand: Lacoste\n• Product Type: Harrington Jacket\n• Colour: Beige\n• Closure: Full-Zip\n• Fit: Regular Fit\n• Style: Casual / Smart Casual",
+      "variants": [
+        {
+          "size": "S",
+          "color": "Beige",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48519204765902",
+          "sku": "SKU-31325"
+        },
+        {
+          "size": "M",
+          "color": "Beige",
+          "stock": 0,
+          "source_available": false,
+          "source_variant_id": "48519204798670",
+          "sku": "SKU-31326"
+        },
+        {
+          "size": "L",
+          "color": "Beige",
+          "stock": 0,
+          "source_available": false,
+          "source_variant_id": "48519204831438",
+          "sku": "SKU-31327"
+        },
+        {
+          "size": "XL",
+          "color": "Beige",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48519204864206",
+          "sku": "SKU-31328"
+        },
+        {
+          "size": "XXL",
+          "color": "Beige",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48519204896974",
+          "sku": "SKU-31329"
+        }
+      ],
+      "images": [
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/e427bb2d-d02d-4fd3-b364-9779e66fe5d4.jpg?v=1794411389",
+          "source_id": "40864642826446",
+          "local_path": "tmp/justoriginal-originals/8855645421774/40864642826446.jpg",
+          "width": 1086,
+          "height": 1448
+        },
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/8be2d717-8534-46de-b026-66850ceff4fa.jpg?v=1794411380",
+          "source_id": "40864642793678",
+          "local_path": "tmp/justoriginal-originals/8855645421774/40864642793678.jpg",
+          "width": 1086,
+          "height": 1448
+        },
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/3c9a50c4-d954-4f5d-a7c3-846de085254b.jpg?v=1794411370",
+          "source_id": "40864642728142",
+          "local_path": "tmp/justoriginal-originals/8855645421774/40864642728142.jpg",
+          "width": 1086,
+          "height": 1448
+        },
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/68ce1059-d426-4737-b697-55dbff2965dc.jpg?v=1794411363",
+          "source_id": "40864642662606",
+          "local_path": "tmp/justoriginal-originals/8855645421774/40864642662606.jpg",
+          "width": 1254,
+          "height": 1254
+        }
+      ]
+    },
+    {
+      "source_id": "8843372036302",
+      "source_url": "https://justoriginal.shop/products/lacoste-men-s-zip-up-harrington-jacket-olive-green",
+      "name": "Lacoste Men`s zip-Up Harrington Jacket Olive Green",
+      "slug": "lacoste-men-s-zip-up-harrington-jacket-olive-green",
+      "existing_slug": "lacoste-harrington-jacket-olive",
+      "price": 22000.0,
+      "compare_at_price": null,
+      "currency": "PKR",
+      "category_id": "men",
+      "subcategory": "Jacket",
+      "brand": "Lacoste",
+      "color": "Olive Green",
+      "description": "Lacoste Men's Zip-Up Harrington Jacket – Olive Green\nElevate your everyday style with the Lacoste Men's Zip-Up Harrington Jacket in Olive Green. Designed with a timeless silhouette and a modern finish, this versatile jacket offers a perfect balance of casual sophistication and everyday comfort. Featuring a full-zip front, a classic Harrington-inspired design, and a stylish olive green color, it is an ideal layering piece for any season. Easy to pair with jeans, chinos, or casual trousers, this jacket delivers effortless style for everyday wear and weekend outings.\nKey Features:\n• Brand: Lacoste\n• Product Type: Men's Harrington Jacket\n• Color: Olive Green\n• Closure: Full-Zip Front\n• Style: Classic, Casual & Contemporary\n• Fit: Regular Fit (depending on the specific model)\n• Occasion: Casual Wear, Travel & Everyday Styling\n• Versatility: Perfect for layering with T-shirts, polos, and sweaters\nA timeless wardrobe essential that combines Lacoste's signature elegance with versatile everyday styling.",
+      "variants": [
+        {
+          "size": "S",
+          "color": "Olive Green",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48460351144142",
+          "sku": "SKU-31171"
+        },
+        {
+          "size": "M",
+          "color": "Olive Green",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48460351176910",
+          "sku": "SKU-31172"
+        },
+        {
+          "size": "L",
+          "color": "Olive Green",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48460351209678",
+          "sku": "SKU-31173"
+        },
+        {
+          "size": "XL",
+          "color": "Olive Green",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48460351242446",
+          "sku": "SKU-31174"
+        },
+        {
+          "size": "XXL",
+          "color": "Olive Green",
+          "stock": 1,
+          "source_available": true,
+          "source_variant_id": "48460351275214",
+          "sku": "SKU-31175"
+        }
+      ],
+      "images": [
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/639d31e8-5a8d-4157-9263-00d25f834c0a.jpg?v=1792516525",
+          "source_id": "40654034895054",
+          "local_path": "tmp/justoriginal-originals/8843372036302/40654034895054.jpg",
+          "width": 1024,
+          "height": 1536
+        },
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/09559894-4249-41b3-bb81-2484a39e6cbb.jpg?v=1792516513",
+          "source_id": "40654034731214",
+          "local_path": "tmp/justoriginal-originals/8843372036302/40654034731214.jpg",
+          "width": 1536,
+          "height": 1024
+        },
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/38c3b2d8-fa6e-4d2b-a951-969bdb1904bc.jpg?v=1792516500",
+          "source_id": "40654034501838",
+          "local_path": "tmp/justoriginal-originals/8843372036302/40654034501838.jpg",
+          "width": 1312,
+          "height": 1199
+        },
+        {
+          "source_url": "https://cdn.shopify.com/s/files/1/0642/9504/3278/files/63cfad30-a99f-4d07-a92f-e212a748eee8.jpg?v=1792516504",
+          "source_id": "40654034567374",
+          "local_path": "tmp/justoriginal-originals/8843372036302/40654034567374.jpg",
+          "width": 1024,
+          "height": 1536
+        }
+      ]
+    }
+  ]
+}

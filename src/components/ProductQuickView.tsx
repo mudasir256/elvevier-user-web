@@ -185,7 +185,7 @@ export function ProductQuickView({ product, onClose }: { product: Product; onClo
             ) : null}
           </div>
           {product.description ? (
-            <p className="mt-3 line-clamp-2 text-sm leading-6 text-[var(--muted)] md:line-clamp-none">{product.description}</p>
+            <p className="mt-3 line-clamp-2 whitespace-pre-line text-sm leading-6 text-[var(--muted)] md:line-clamp-none">{product.description}</p>
           ) : null}
 
           <div className="mt-3 shrink-0 border-t border-black/10 bg-white pt-1 pb-[max(0.75rem,env(safe-area-inset-bottom))] md:mt-auto md:pb-0">

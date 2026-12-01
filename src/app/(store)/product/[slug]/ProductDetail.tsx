@@ -89,7 +89,7 @@ export function ProductDetail({ product, initialColor }: { product: Product; ini
             {product.saleName} price · you save {formatPrice(product.compareAtPrice - product.price)}
           </p>
         ) : null}
-        {product.description ? <p className="mt-4 text-base leading-6 text-[var(--muted)]">{product.description}</p> : null}
+        {product.description ? <p className="mt-4 whitespace-pre-line text-base leading-6 text-[var(--muted)]">{product.description}</p> : null}
 
         {photos.length > 1 ? (
           <div className="mt-5 flex gap-2 overflow-x-auto pb-1">

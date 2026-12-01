@@ -1,0 +1,344 @@
+{
+  "imported_at": "2026-12-01T21:18:46.827Z",
+  "source": "https://justoriginal.shop",
+  "inventory_policy": "User requested stock 1 for each source-available size; 0 for unavailable sizes. Source does not disclose inventory quantities.",
+  "created": 17,
+  "updated": 3,
+  "products_verified": 20,
+  "images_verified": 80,
+  "image_bytes": 8613076,
+  "unrelated_products_preserved": 65,
+  "products": [
+    {
+      "id": "3759bd15-019c-4f6a-8d61-3c270bd8aeaa",
+      "name": "Emporio Armani French terry jersey sweatshirt with embroidered signature logo Navy Blue",
+      "slug": "emporio-armani-french-terry-jersey-sweatshirt-with-embroidered-signature-logo-navy-blue",
+      "price": 7000,
+      "category_id": "men",
+      "subcategory": "Sweatshirt",
+      "images": 5,
+      "available_sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ]
+    },
+    {
+      "id": "bb86b558-3b4e-4003-8258-e2f7fbe055ef",
+      "name": "Emporio Armani French terry jersey sweatshirt with embroidered signature logo Grey",
+      "slug": "emporio-armani-french-terry-jersey-sweatshirt-with-embroidered-signature-logo-grey",
+      "price": 7000,
+      "category_id": "men",
+      "subcategory": "Sweatshirt",
+      "images": 5,
+      "available_sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ]
+    },
+    {
+      "id": "e0400bd7-fbac-4699-9c72-61fbcf91fdc7",
+      "name": "Armani Exchange sweatshirt in bonded stretch cotton Navy Blue",
+      "slug": "armani-exchange-sweatshirt-in-bonded-stretch-cotton-navy-blue",
+      "price": 7000,
+      "category_id": "men",
+      "subcategory": "Sweatshirt",
+      "images": 5,
+      "available_sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ]
+    },
+    {
+      "id": "1637b986-f2bb-41a1-950f-d706770d0a23",
+      "name": "Armani Exchange sweatshirt in bonded stretch cotton Creem White",
+      "slug": "armani-exchange-sweatshirt-in-bonded-stretch-cotton-creem-white",
+      "price": 7000,
+      "category_id": "men",
+      "subcategory": "Sweatshirt",
+      "images": 3,
+      "available_sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ]
+    },
+    {
+      "id": "a05da679-bce6-4ca2-a6dd-2a1f28434a2e",
+      "name": "Armani Exchange sweatshirt in bonded stretch cotton Brown",
+      "slug": "armani-exchange-sweatshirt-in-bonded-stretch-cotton-brown",
+      "price": 7000,
+      "category_id": "men",
+      "subcategory": "Sweatshirt",
+      "images": 5,
+      "available_sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ]
+    },
+    {
+      "id": "c4c66e32-75b1-4387-b89f-593e1a8ba341",
+      "name": "Emporio Armani Men's Logo Crewneck Sweatshirt Black",
+      "slug": "emporio-armani-mens-logo-crewneck-sweatshirt-black",
+      "price": 7000,
+      "category_id": "men",
+      "subcategory": "Sweatshirt",
+      "images": 5,
+      "available_sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ]
+    },
+    {
+      "id": "e48724db-63d7-409b-9662-f842a734ad74",
+      "name": "Emporio Armani Men's Logo Crewneck Sweatshirt Navy Blue",
+      "slug": "emporio-armani-mens-logo-crewneck-sweatshirt-navy-blue",
+      "price": 7000,
+      "category_id": "men",
+      "subcategory": "Sweatshirt",
+      "images": 5,
+      "available_sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ]
+    },
+    {
+      "id": "23ecb9f4-97ad-4b4e-8678-6643ce9102aa",
+      "name": "Emporio Armani Men's Logo Crewneck Sweatshirt White",
+      "slug": "emporio-armani-mens-logo-crewneck-sweatshirt-white",
+      "price": 7000,
+      "category_id": "men",
+      "subcategory": "Sweatshirt",
+      "images": 5,
+      "available_sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ]
+    },
+    {
+      "id": "8dddcc22-4add-458b-9bf2-9a7badd63525",
+      "name": "Tommy Hilfiger Flag Logo Brushed-Back Raglan Sweatshirt Off White",
+      "slug": "tommy-hilfiger-flag-logo-brushed-back-raglan-sweatshirt-off-white",
+      "price": 6000,
+      "category_id": "men",
+      "subcategory": "Sweatshirt",
+      "images": 1,
+      "available_sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ]
+    },
+    {
+      "id": "fda6294d-b69d-4240-b885-7f3a7349f882",
+      "name": "Tommy Hilfiger Flag Logo Brushed-Back Raglan Sweatshirt Brown",
+      "slug": "tommy-hilfiger-flag-logo-brushed-back-raglan-sweatshirt-brown",
+      "price": 6000,
+      "category_id": "men",
+      "subcategory": "Sweatshirt",
+      "images": 4,
+      "available_sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ]
+    },
+    {
+      "id": "8dd7b8b3-0ba1-47e2-98fd-a3617fe504fe",
+      "name": "Tommy Hilfiger Flag Logo Brushed-Back Raglan Sweatshirt Charcoal Grey",
+      "slug": "tommy-hilfiger-flag-logo-brushed-back-raglan-sweatshirt-charcoal-grey",
+      "price": 6000,
+      "category_id": "men",
+      "subcategory": "Sweatshirt",
+      "images": 5,
+      "available_sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ]
+    },
+    {
+      "id": "c80efaf8-bc11-4b66-9486-363c8fd96ca0",
+      "name": "Armani Exchange Printed Fleece Hoodie Mehroon",
+      "slug": "armani-exchange-printed-fleece-hoodie-maroon",
+      "price": 7500,
+      "category_id": "men",
+      "subcategory": "Hoodie",
+      "images": 3,
+      "available_sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ]
+    },
+    {
+      "id": "93ab7395-6c7c-42cf-bade-343ed57080bf",
+      "name": "Ralph Lauren Suede Jacket White",
+      "slug": "ralph-lauren-suede-jacket-white",
+      "price": 29950,
+      "category_id": "men",
+      "subcategory": "Jacket",
+      "images": 3,
+      "available_sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ]
+    },
+    {
+      "id": "866eea9e-07c7-4b0c-b2db-d148aa3aba5c",
+      "name": "Ralph Lauren Suede Jacket Black",
+      "slug": "ralph-lauren-suede-jacket-black",
+      "price": 29950,
+      "category_id": "men",
+      "subcategory": "Jacket",
+      "images": 3,
+      "available_sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ]
+    },
+    {
+      "id": "bcce7c36-d384-4a3a-8a04-f87667ba2a8d",
+      "name": "Ralph Lauren Suede Jacket Camel Brown",
+      "slug": "ralph-lauren-suede-jacket-rust-brown",
+      "price": 29950,
+      "category_id": "men",
+      "subcategory": "Jacket",
+      "images": 3,
+      "available_sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ]
+    },
+    {
+      "id": "00bb97c2-6b80-49f0-b350-0051e906c822",
+      "name": "Ralph Lauren Suede Jacket Olive Green",
+      "slug": "ralph-lauren-suede-jacket-olive-green",
+      "price": 29950,
+      "category_id": "men",
+      "subcategory": "Jacket",
+      "images": 3,
+      "available_sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ]
+    },
+    {
+      "id": "f6198c98-548a-4b4c-aa70-7e4b35a94f27",
+      "name": "Ralph Lauren Versity Jacket Cream White",
+      "slug": "ralph-lauren-versity-jacket-cream-white",
+      "price": 12500,
+      "category_id": "men",
+      "subcategory": "Jacket",
+      "images": 5,
+      "available_sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ]
+    },
+    {
+      "id": "49710965-fe81-450e-b0e2-ac1631c91930",
+      "name": "Ralph Lauren Versity Jacket Green",
+      "slug": "ralph-lauren-versity-jacket-green",
+      "price": 12500,
+      "category_id": "men",
+      "subcategory": "Jacket",
+      "images": 4,
+      "available_sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ]
+    },
+    {
+      "id": "8494a372-67cc-4fda-be86-68553dafbcfa",
+      "name": "Lacoste Men`s zip-Up Harrington Jacket Beige",
+      "slug": "lacoste-harrington-jacket-beige",
+      "price": 22000,
+      "category_id": "men",
+      "subcategory": "Jacket",
+      "images": 4,
+      "available_sizes": [
+        "S",
+        "XL",
+        "XXL"
+      ]
+    },
+    {
+      "id": "f1d3d939-bc5a-4281-8182-089d324804f3",
+      "name": "Lacoste Men`s zip-Up Harrington Jacket Olive Green",
+      "slug": "lacoste-harrington-jacket-olive",
+      "price": 22000,
+      "category_id": "men",
+      "subcategory": "Jacket",
+      "images": 4,
+      "available_sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ]
+    }
+  ],
+  "local_storefront_verification": {
+    "products_verified": 20,
+    "category_pages_verified": 3,
+    "checks": [
+      "HTTP 200",
+      "exact source prices",
+      "complete descriptions",
+      "all gallery images",
+      "correct category listings"
+    ]
+  },
+  "description_formatting_verified": true,
+  "live_product_verified": "https://www.empulse.store/product/ralph-lauren-suede-jacket-white"
+}
