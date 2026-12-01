@@ -17,7 +17,7 @@ export async function POST(request: Request) {
     const {
       email, firstName, lastName, address, apartment,
       city, state, postalCode, phone, orderItems,
-      subtotal, promoCode,
+      subtotal, promoCode, paymentMethod = "cod", advanceAccepted,
     } = await request.json();
 
     if (!email || !firstName || !lastName || !address || !city || !phone) {
@@ -58,6 +58,13 @@ export async function POST(request: Request) {
       total: server.subtotal - discount + fee,
     };
 
+    if (!["cod", "online_transfer"].includes(paymentMethod)) {
+      return NextResponse.json({ error: "Please select a valid payment method." }, { status: 400 });
+    }
+    if (priced.total >= 40000 && advanceAccepted !== true) {
+      return NextResponse.json({ error: "Please confirm the 20% advance payment requirement for orders of Rs. 40,000 or more." }, { status: 400 });
+    }
+
     const stock = await reserveStock(
       orderItems.map((item: { productId?: string; size?: string; color?: string; variant?: string; quantity?: number }) => ({
         productId: item.productId,
@@ -89,7 +96,7 @@ export async function POST(request: Request) {
         subtotal: priced.subtotal,
         shipping: priced.shipping,
         total: priced.total,
-        payment_method: "cod", // No online payment gateway yet; never trust a "card" sent by an old page.
+        payment_method: paymentMethod,
         status: "pending",
         ...promo,
       })
@@ -117,7 +124,7 @@ export async function POST(request: Request) {
       total: priced.total,
       discount: promo?.discount ?? 0,
       promoCode: promo?.promo_code,
-      paymentMethod: "cod",
+      paymentMethod,
     };
     after(() => Promise.all([sendOrderConfirmation(placed), sendNewOrderAlert(placed)]));
 

@@ -46,7 +46,7 @@ function orderNumber(id: string) {
 }
 
 function confirmationHtml(order: OrderEmail) {
-  const cod = true; // No online payment gateway yet: every order is cash on delivery (see shippingLabel.ts).
+  const cod = order.paymentMethod !== "online_transfer";
   const rows = order.items
     .map((item) => {
       const details = [item.variant, item.size ? `Size ${item.size}` : "", `Qty ${item.quantity}`].filter(Boolean).join(" · ");
@@ -104,7 +104,7 @@ function confirmationHtml(order: OrderEmail) {
                 </td>
                 <td style="padding:16px;vertical-align:top;width:50%">
                   <div style="font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#8a7f78">Payment</div>
-                  <div style="margin-top:6px;font-size:13px;line-height:1.6;color:#2c2825">${cod ? "Cash on delivery<br>First check, then pay" : "Card"}</div>
+                  <div style="margin-top:6px;font-size:13px;line-height:1.6;color:#2c2825">${cod ? "Cash on delivery<br>First check, then pay" : "Online transfer (verification pending)"}</div>
                 </td>
               </tr>
             </table>
@@ -134,7 +134,7 @@ function whatsappNumber(phone: string) {
 
 // The message the team sends the customer on WhatsApp to confirm the order.
 export function whatsappConfirmMessage(order: OrderEmail) {
-  const cod = true; // No online payment gateway yet: every order is cash on delivery (see shippingLabel.ts).
+  const cod = order.paymentMethod !== "online_transfer";
   const items = order.items.map((item) => {
     const details = [item.variant, item.size ? `Size ${item.size}` : ""].filter(Boolean).join(", ");
     return `- ${item.quantity} x ${item.name}${details ? ` (${details})` : ""}: ${money(item.price * item.quantity)}`;
@@ -150,7 +150,7 @@ export function whatsappConfirmMessage(order: OrderEmail) {
     `Subtotal: ${money(order.subtotal)}`,
     ...(order.discount ? [`Discount${order.promoCode ? ` (${order.promoCode})` : ""}: - ${money(order.discount)}`] : []),
     `Delivery: ${order.shipping}`,
-    `Total: ${money(order.total)}${cod ? " (Cash on delivery)" : " (Paid by card)"}`,
+    `Total: ${money(order.total)}${cod ? " (Cash on delivery)" : " (Online transfer: verification pending)"}`,
     "",
     `Delivery address: ${address}`,
     `Phone: ${order.phone}`,
@@ -161,7 +161,7 @@ export function whatsappConfirmMessage(order: OrderEmail) {
 }
 
 function alertHtml(order: OrderEmail) {
-  const cod = true; // No online payment gateway yet: every order is cash on delivery (see shippingLabel.ts).
+  const cod = order.paymentMethod !== "online_transfer";
   const units = order.items.reduce((sum, item) => sum + Number(item.quantity || 0), 0);
   const message = whatsappConfirmMessage(order);
   const whatsappLink = `https://wa.me/${whatsappNumber(order.phone)}?text=${encodeURIComponent(message)}`;
@@ -191,9 +191,16 @@ function alertHtml(order: OrderEmail) {
           <tr><td style="height:6px;background-color:#4a142a"></td></tr>
           <tr><td style="padding:24px 28px 8px;text-align:center">
             <p style="margin:0;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#4a142a">New order</p>
-            <h1 style="margin:8px 0 0;font-size:22px;line-height:1.3;color:#2c2825">${money(order.total)} · ${units} item${units === 1 ? "" : "s"} · ${cod ? "COD" : "Card"}</h1>
+            <h1 style="margin:8px 0 0;font-size:22px;line-height:1.3;color:#2c2825">${money(order.total)} · ${units} item${units === 1 ? "" : "s"} · ${cod ? "COD" : "Online transfer (verification pending)"}</h1>
             <p style="display:inline-block;margin:12px 0 0;padding:6px 14px;border-radius:999px;background:#f4e6ec;font-size:13px;font-weight:600;color:#4a142a">Order #${orderNumber(order.id)}</p>
           </td></tr>
+
+          ${order.total >= 40000 ? `<tr><td style="padding:16px 28px 0">
+            <div style="padding:16px;border:2px solid #d97706;border-radius:12px;background:#fffbeb;color:#92400e;font-size:14px;line-height:1.7">
+              <strong>Action required: collect 20% advance payment</strong><br>
+              This order is Rs. 40,000 or more. Collect <strong>${money(Math.round(order.total * 0.2))}</strong> (20% of ${money(order.total)}) from this customer before dispatch. Verify any online payment already received before requesting the advance.
+            </div>
+          </td></tr>` : ""}
 
           <tr><td style="padding:16px 28px 0">
             <div style="font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#8a7f78">WhatsApp confirmation message</div>
@@ -210,7 +217,8 @@ function alertHtml(order: OrderEmail) {
               ${detail("Phone", `<a href="tel:${escape(order.phone)}" style="color:#4a142a">${escape(order.phone)}</a>`)}
               ${detail("Email", `<a href="mailto:${escape(order.email)}" style="color:#4a142a">${escape(order.email)}</a>`)}
               ${detail("Address", address)}
-              ${detail("Payment", cod ? `Cash on delivery: collect ${money(order.total)}` : "Paid by card")}
+              ${detail("Payment method", cod ? "Cash on delivery (COD)" : "Online transfer")}
+              ${detail("Payment status", cod ? `Collect ${money(order.total)} on delivery` : "Verification pending — verify bank transfer before dispatch")}
             </table>
           </td></tr>
 
@@ -238,7 +246,14 @@ function alertHtml(order: OrderEmail) {
 async function send(to: string[], subject: string, html: string, replyTo?: string) {
   const key = process.env.RESEND_API_KEY;
   const recipients = to.filter(Boolean);
-  if (!key || !recipients.length) return;
+  if (!key) {
+    console.error("Order email skipped: RESEND_API_KEY is missing. Configure it in .env.local and restart the dev server.");
+    return;
+  }
+  if (!recipients.length) {
+    console.error("Order email skipped: no recipient configured.");
+    return;
+  }
   try {
     const response = await fetch(RESEND_URL, {
       method: "POST",

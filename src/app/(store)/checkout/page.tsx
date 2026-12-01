@@ -16,14 +16,14 @@ function formatPrice(price: number) {
   return `Rs. ${price.toLocaleString()}`;
 }
 
-// Only cash on delivery: there is no online payment gateway yet.
-type PaymentMethod = "cod";
+type PaymentMethod = "cod" | "online_transfer";
 
 export default function CheckoutPage() {
   const { items, itemCount, total, savings, saleName, clearCart, refreshCart, ready } = useCart();
   const [placed, setPlaced] = useState(false);
   const [orderId, setOrderId] = useState<string | null>(null);
-  const paymentMethod: PaymentMethod = "cod";
+  const [paymentMethod, setPaymentMethod] = useState<PaymentMethod>("cod");
+  const [advanceAccepted, setAdvanceAccepted] = useState(false);
   const [sameAsShipping, setSameAsShipping] = useState(true);
   const [apiError, setApiError] = useState<string | null>(null);
   const [email, setEmail] = useState("");
@@ -129,6 +129,10 @@ export default function CheckoutPage() {
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setApiError(null);
+    if (orderTotal >= 40000 && !advanceAccepted) {
+      setApiError("Please confirm the 20% advance payment requirement before placing your order.");
+      return;
+    }
 
     const orderData = {
       email,
@@ -154,6 +158,7 @@ export default function CheckoutPage() {
       shipping: shippingCost === 0 ? "Free" : `Rs. ${shippingCost}`,
       total: orderTotal,
       paymentMethod,
+      advanceAccepted,
       promoCode: promo?.code,
     };
 
@@ -388,16 +393,29 @@ export default function CheckoutPage() {
               )}
             </section>
 
-            {/* Payment: cash on delivery only, until an online payment gateway is connected */}
             <section className="bg-[var(--card)] rounded-2xl p-6 border border-[var(--border)]">
               <h2 className="section-heading mb-4">Payment</h2>
-              <div className="flex items-center gap-3 p-4 rounded-xl border-2 border-[var(--accent)] bg-[var(--accent)]/5 text-[var(--accent)]">
-                <svg className="w-5 h-5 shrink-0 text-[#4a142a]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M3 7h18v10H3V7Zm9 7.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5ZM6 10v.01M18 14v.01" /></svg>
-                <div>
-                  <p className="font-medium">Cash on delivery</p>
-                  <p className="text-xs text-[var(--muted)]">First check your order, then pay the rider.</p>
-                </div>
+              <div className="grid sm:grid-cols-2 gap-3">
+                {([['cod', 'Cash on delivery'], ['online_transfer', 'Online transfer']] as const).map(([value, label]) => (
+                  <label key={value} className={`flex items-center gap-3 p-4 rounded-xl border-2 cursor-pointer ${paymentMethod === value ? 'border-[var(--accent)] bg-[var(--accent)]/5' : 'border-[var(--border)]'}`}>
+                    <input type="radio" name="paymentMethod" value={value} checked={paymentMethod === value} onChange={() => setPaymentMethod(value)} />
+                    <span className="font-medium">{label}</span>
+                  </label>
+                ))}
               </div>
+              {paymentMethod === "online_transfer" && (
+                <div className="mt-5 space-y-4">
+                  <dl className="rounded-xl border border-[var(--border)] bg-[var(--background)] divide-y divide-[var(--border)] text-sm">
+                    {[["Bank name", "Askari Commercial Bank"], ["Account title", "Empulse"], ["Account number", "05150200001331"], ["IBAN", "PK81ASCM0005150200001331"]].map(([label, value]) => (
+                      <div key={label} className="p-4 flex flex-col sm:flex-row sm:justify-between gap-2">
+                        <dt className="text-[var(--muted)]">{label}</dt><dd className="font-medium break-all select-all">{value}</dd>
+                      </div>
+                    ))}
+                  </dl>
+                  {paymentMethod === "online_transfer" && <p className="rounded-xl bg-green-50 p-4 text-sm font-semibold text-green-900">Get 5% cashback when you pay by online transfer.</p>}
+                  <p className="text-sm text-[var(--muted)]">Transfer {formatPrice(paymentMethod === "online_transfer" ? orderTotal : Math.round(orderTotal * 0.2))} to the account above. Keep your payment receipt for order confirmation. Payments are verified before dispatch.</p>
+                </div>
+              )}
             </section>
           </div>
 
@@ -512,9 +530,15 @@ export default function CheckoutPage() {
                   {apiError}
                 </div>
               )}
+              {orderTotal >= 40000 && (
+                <label className="mt-6 flex items-start gap-3 rounded-xl border border-[var(--border)] bg-[var(--background)] p-4 text-sm cursor-pointer">
+                  <input type="checkbox" required checked={advanceAccepted} onChange={(event) => setAdvanceAccepted(event.target.checked)} className="mt-1 shrink-0" />
+                  <span>I understand that orders of Rs. 40,000 or more require 20% advance payment ({formatPrice(Math.round(orderTotal * 0.2))}) before dispatch.</span>
+                </label>
+              )}
               <button
                 type="submit"
-                disabled={loading}
+                disabled={loading || (orderTotal >= 40000 && !advanceAccepted)}
                 className="w-full mt-6 py-4 bg-[var(--accent)] text-white font-medium rounded-lg hover:opacity-90 transition disabled:opacity-70 disabled:cursor-not-allowed"
               >
                 {loading ? "Processing…" : "Place order"}

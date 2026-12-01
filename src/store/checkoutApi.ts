@@ -27,6 +27,7 @@ interface CheckoutRequest {
   shipping: string;
   total: number;
   paymentMethod: string;
+  advanceAccepted?: boolean;
   promoCode?: string;
 }
 
