@@ -12,6 +12,7 @@ import {
   useDeleteOrderNoteMutation,
 } from "@/store/ordersApi";
 import { StatusBadge } from "@/components/admin/StatusBadge";
+import { CustomerHistory } from "@/components/admin/CustomerHistory";
 import { downloadShippingLabel } from "@/lib/shippingLabel";
 
 function formatPrice(price: number) {
@@ -283,6 +284,8 @@ export default function OrderDetailPage({
           </div>
         </div>
       </div>
+
+      <CustomerHistory orderId={order._id} />
 
       <div className="bg-white rounded-xl border border-gray-200 p-6">
         <h2 className="text-sm font-semibold text-gray-700 uppercase tracking-wider mb-4">Order Items</h2>

@@ -11,7 +11,9 @@ import {
   useLazyExportOrdersQuery,
 } from "@/store/ordersApi";
 import { StatusBadge } from "@/components/admin/StatusBadge";
-import { OrdersCalendar, dayKey, formatDayLabel, shiftDay } from "@/components/admin/OrdersCalendar";
+import { dayKey, formatDayLabel, shiftDay } from "@/components/admin/OrdersCalendar";
+import { CityFilter } from "@/components/admin/CityFilter";
+import { cityGroup } from "@/lib/cities";
 
 function formatPrice(price: number) {
   return `Rs. ${price.toLocaleString()}`;
@@ -40,23 +42,54 @@ export default function OrdersPage() {
   const [deleteConfirm, setDeleteConfirm] = useState<string | null>(null);
   const [selectedOrders, setSelectedOrders] = useState<Set<string>>(new Set());
   const [bulkStatus, setBulkStatus] = useState("");
-  // Calendar: ?date=YYYY-MM-DD opens the page on one day's orders.
+  // Date picker: ?date=YYYY-MM-DD opens the page on one day's orders.
   const initialDay = searchParams.get("date");
   const [selectedDay, setSelectedDay] = useState<string | null>(initialDay && /^\d{4}-\d{2}-\d{2}$/.test(initialDay) ? initialDay : null);
-  const [showCalendar, setShowCalendar] = useState(Boolean(selectedDay));
+  const today = dayKey(new Date());
+  // City dropdown: ?city=Karachi opens the page on one city's orders.
+  const [selectedCity, setSelectedCity] = useState<string | null>(searchParams.get("city"));
 
-  const { data: allOrders, isLoading, isFetching } = useGetOrdersQuery({
-    status: statusFilter,
-    search: debouncedSearch,
-  });
-  // The table shows the chosen day only; the calendar always counts every day.
-  const orders = useMemo(
+  // Every order (matching the search) comes down once; day, city and status are picked here,
+  // so the tab counts and the list below always agree.
+  const { data: allOrders, isLoading, isFetching } = useGetOrdersQuery(
+    { status: "all", search: debouncedSearch },
+    { refetchOnMountOrArgChange: true }
+  );
+  // Filters stack: day, then city, then status. The city dropdown lists the chosen day's cities,
+  // and the status tabs count the chosen day and city.
+  const dayOrders = useMemo(
     () => (selectedDay ? allOrders?.filter((order) => dayKey(order.createdAt) === selectedDay) : allOrders),
     [allOrders, selectedDay]
   );
+  const cityOptions = useMemo(() => {
+    const counts = new Map<string, number>();
+    for (const order of dayOrders ?? []) {
+      const city = cityGroup(order.deliveryAddress.city);
+      counts.set(city, (counts.get(city) ?? 0) + 1);
+    }
+    if (selectedCity && !counts.has(selectedCity)) counts.set(selectedCity, 0);
+    return [...counts].map(([name, count]) => ({ name, count })).sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
+  }, [dayOrders, selectedCity]);
+  const placeOrders = useMemo(
+    () => (selectedCity ? dayOrders?.filter((order) => cityGroup(order.deliveryAddress.city) === selectedCity) : dayOrders),
+    [dayOrders, selectedCity]
+  );
+  const orders = useMemo(
+    () => (statusFilter === "all" ? placeOrders : placeOrders?.filter((order) => order.status === statusFilter)),
+    [placeOrders, statusFilter]
+  );
+  const countFor = (status: string) => (status === "all" ? placeOrders?.length : placeOrders?.filter((order) => order.status === status).length);
   const dayTotal = orders?.reduce((sum, order) => sum + (Number(order.total) || 0), 0) ?? 0;
   const pickDay = (day: string | null) => {
     setSelectedDay(day);
+    setSelectedOrders(new Set());
+  };
+  const pickCity = (city: string | null) => {
+    setSelectedCity(city);
+    setSelectedOrders(new Set());
+  };
+  const setStatus = (status: string) => {
+    setStatusFilter(status);
     setSelectedOrders(new Set());
   };
 
@@ -123,21 +156,37 @@ export default function OrdersPage() {
           <h1 className="text-2xl font-bold text-gray-900">Orders</h1>
           <p className="text-sm text-gray-500 mt-1">Manage and track all customer orders</p>
         </div>
-        <div className="flex items-center gap-2">
-          <button
-            type="button"
-            onClick={() => setShowCalendar((open) => !open)}
-            aria-expanded={showCalendar}
-            className={`flex items-center gap-1.5 px-3 py-2 text-sm font-medium rounded-lg border transition-colors ${
-              showCalendar ? "text-white border-transparent" : "text-gray-700 bg-white border-gray-200 hover:bg-gray-50"
-            }`}
-            style={showCalendar ? { backgroundColor: "#4a142a" } : undefined}
-          >
-            <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
-            </svg>
-            Calendar
-          </button>
+        <div className="flex flex-wrap items-center gap-2">
+          <div className="flex items-center gap-1 rounded-lg border border-gray-200 bg-white p-1">
+            <label className="flex items-center gap-1.5 pl-2 text-sm font-medium text-gray-700">
+              <svg className="w-4 h-4 text-[#4a142a]" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+              </svg>
+              <span className="sr-only">Orders on date</span>
+              <input
+                type="date"
+                value={selectedDay ?? ""}
+                max={today}
+                onChange={(e) => pickDay(e.target.value || null)}
+                className="rounded-md border-0 bg-transparent px-1 py-1 text-sm text-gray-900 focus:outline-none focus:ring-2 focus:ring-amber-500/30"
+              />
+            </label>
+            {[
+              { label: "Today", day: today },
+              { label: "Yesterday", day: shiftDay(today, -1) },
+            ].map(({ label, day }) => (
+              <button
+                key={label}
+                type="button"
+                onClick={() => pickDay(day)}
+                className={`px-2.5 py-1.5 text-xs font-semibold rounded-md transition-colors ${
+                  selectedDay === day ? "bg-[#4a142a] text-white" : "text-gray-600 hover:bg-gray-100"
+                }`}
+              >
+                {label}
+              </button>
+            ))}
+          </div>
           <button
             onClick={handleExport}
             className="flex items-center gap-1.5 px-3 py-2 text-sm font-medium text-gray-700 bg-white border border-gray-200 rounded-lg hover:bg-gray-50 transition-colors"
@@ -153,8 +202,10 @@ export default function OrdersPage() {
         </div>
       </div>
 
-      <div className="flex flex-col sm:flex-row gap-3 mb-4">
-        <div className="relative flex-1 max-w-md">
+      <div className="flex flex-col 2xl:flex-row gap-3 mb-4">
+        <div className="flex flex-col sm:flex-row gap-2 flex-1 w-full 2xl:max-w-2xl">
+        <CityFilter cities={cityOptions} value={selectedCity} onChange={pickCity} />
+        <div className="relative flex-1 w-full max-w-md">
           <svg className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-[#4a142a]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
           </svg>
@@ -166,29 +217,39 @@ export default function OrdersPage() {
             className="w-full pl-10 pr-4 py-2.5 rounded-lg border border-gray-200 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-amber-500/30 focus:border-amber-500"
           />
         </div>
+        </div>
         <div className="flex flex-wrap gap-1.5">
-          {ALL_STATUSES.map((s) => (
-            <button
-              key={s}
-              onClick={() => setStatusFilter(s)}
-              className={`px-3 py-2 rounded-lg text-xs font-semibold capitalize transition-colors ${
-                statusFilter === s
-                  ? "bg-[#4a142a] text-white"
-                  : "bg-white text-gray-600 border border-gray-200 hover:bg-gray-50"
-              }`}
-            >
-              {s}
-            </button>
-          ))}
+          {ALL_STATUSES.map((s) => {
+            const count = countFor(s);
+            return (
+              <button
+                key={s}
+                onClick={() => setStatus(s)}
+                className={`inline-flex items-center gap-1.5 px-3 py-2 rounded-lg text-xs font-semibold capitalize transition-colors ${
+                  statusFilter === s
+                    ? "bg-[#4a142a] text-white"
+                    : "bg-white text-gray-600 border border-gray-200 hover:bg-gray-50"
+                }`}
+              >
+                {s}
+                {count !== undefined ? (
+                  <span
+                    className={`min-w-5 rounded-full px-1.5 py-0.5 text-[10px] leading-none ${
+                      statusFilter === s ? "bg-white/25 text-white" : "bg-gray-100 text-gray-500"
+                    }`}
+                  >
+                    {count}
+                  </span>
+                ) : null}
+              </button>
+            );
+          })}
         </div>
       </div>
 
-      {showCalendar && allOrders ? (
-        <OrdersCalendar orders={allOrders} selected={selectedDay} onSelect={pickDay} accent="#4a142a" />
-      ) : null}
-
-      {selectedDay ? (
+      {selectedDay || selectedCity ? (
         <div className="flex flex-wrap items-center gap-3 mb-4 p-3 bg-white border border-gray-200 rounded-xl">
+          {selectedDay ? (
           <div className="flex items-center gap-1">
             <button
               type="button"
@@ -204,7 +265,7 @@ export default function OrdersPage() {
             <button
               type="button"
               onClick={() => pickDay(shiftDay(selectedDay, 1))}
-              disabled={selectedDay >= dayKey(new Date())}
+              disabled={selectedDay >= today}
               className="p-1.5 rounded-lg text-gray-600 hover:bg-gray-100 disabled:opacity-30"
               aria-label="Next day"
             >
@@ -213,17 +274,41 @@ export default function OrdersPage() {
               </svg>
             </button>
           </div>
+          ) : null}
+          {selectedCity ? (
+            <span className="inline-flex items-center gap-1 rounded-full bg-[#4a142a]/10 px-2.5 py-1 text-xs font-semibold text-[#4a142a]">
+              {selectedCity}
+              <button type="button" onClick={() => pickCity(null)} className="rounded-full p-0.5 hover:bg-[#4a142a]/20" aria-label={`Remove ${selectedCity} filter`}>
+                <svg className="h-3 w-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M6 18L18 6M6 6l12 12" />
+                </svg>
+              </button>
+            </span>
+          ) : null}
           <span className="text-sm text-gray-600">
-            <strong className="text-gray-900">{orders?.length ?? 0}</strong> order{(orders?.length ?? 0) === 1 ? "" : "s"} ·{" "}
+            <strong className="text-gray-900">{orders?.length ?? 0}</strong>{statusFilter !== "all" ? ` ${statusFilter}` : ""} order{(orders?.length ?? 0) === 1 ? "" : "s"} ·{" "}
             <strong className="text-gray-900">{formatPrice(dayTotal)}</strong>
           </span>
-          <button
-            type="button"
-            onClick={() => pickDay(null)}
-            className="ml-auto px-3 py-1.5 text-xs font-semibold text-gray-600 bg-gray-100 rounded-lg hover:bg-gray-200"
-          >
-            Show all days
-          </button>
+          <div className="ml-auto flex items-center gap-2">
+            {statusFilter !== "all" ? (
+              <button
+                type="button"
+                onClick={() => setStatus("all")}
+                className="px-3 py-1.5 text-xs font-semibold text-gray-600 bg-gray-100 rounded-lg hover:bg-gray-200"
+              >
+                All statuses
+              </button>
+            ) : null}
+            {selectedDay ? (
+              <button
+                type="button"
+                onClick={() => pickDay(null)}
+                className="px-3 py-1.5 text-xs font-semibold text-gray-600 bg-gray-100 rounded-lg hover:bg-gray-200"
+              >
+                Show all days
+              </button>
+            ) : null}
+          </div>
         </div>
       ) : null}
 
@@ -267,7 +352,7 @@ export default function OrdersPage() {
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2" />
             </svg>
             <p className="text-gray-500 font-medium">No orders found</p>
-            <p className="text-sm text-gray-400 mt-1">{selectedDay ? "No orders on this day" : "Try adjusting your filters"}</p>
+            <p className="text-sm text-gray-400 mt-1">{selectedCity && selectedDay ? `No orders from ${selectedCity} on this day` : selectedDay ? "No orders on this day" : selectedCity ? `No orders from ${selectedCity}` : "Try adjusting your filters"}</p>
           </div>
         ) : (
           <div className="overflow-x-auto">
