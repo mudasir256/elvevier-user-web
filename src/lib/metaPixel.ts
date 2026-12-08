@@ -1,4 +1,6 @@
-export const META_PIXEL_ID = "2346883336121456";
+// Every pixel listed here is initialised on page load; each fbq("track") call then
+// reaches all of them, so PageView, ViewContent, AddToCart, Purchase etc. go to every pixel.
+export const META_PIXEL_IDS = ["2346883336121456", "1036002422876750"];
 const CURRENCY = "PKR";
 
 type MetaParams = Record<string, unknown>;
@@ -59,7 +61,7 @@ export function identifyMetaUser(user: {
   if (state) data.st = state;
   if (postalCode) data.zp = postalCode;
   if (user.externalId) data.external_id = user.externalId;
-  window.fbq("init", META_PIXEL_ID, data);
+  for (const id of META_PIXEL_IDS) window.fbq("init", id, data);
 }
 
 function normalizePhone(phone?: string) {

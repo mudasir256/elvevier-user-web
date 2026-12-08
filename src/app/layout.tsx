@@ -7,6 +7,7 @@ import { CartProvider, type CartItem } from "@/context/CartContext";
 import { MetaPixelPageView } from "@/components/MetaPixel";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
 import { readCartCookie } from "@/lib/cartToken";
+import { META_PIXEL_IDS } from "@/lib/metaPixel";
 import { ReduxProvider } from "@/store/ReduxProvider";
 import { SITE_DESCRIPTION, SITE_NAME, SITE_URL } from "@/lib/site";
 
@@ -92,19 +93,22 @@ export default async function RootLayout({
           t.src=v;s=b.getElementsByTagName(e)[0];
           s.parentNode.insertBefore(t,s)}(window, document,'script',
           'https://connect.facebook.net/en_US/fbevents.js');
-          fbq('init', '2346883336121456');
+          ${META_PIXEL_IDS.map((id) => `fbq('init', '${id}');`).join("\n          ")}
           if (location.pathname.indexOf('/admin') !== 0) fbq('track', 'PageView');
         `}</Script>
       </head>
       <body className="antialiased min-h-screen flex flex-col" suppressHydrationWarning>
         <noscript>
-          <img
-            height="1"
-            width="1"
-            style={{ display: "none" }}
-            src="https://www.facebook.com/tr?id=2346883336121456&ev=PageView&noscript=1"
-            alt=""
-          />
+          {META_PIXEL_IDS.map((id) => (
+            <img
+              key={id}
+              height="1"
+              width="1"
+              style={{ display: "none" }}
+              src={`https://www.facebook.com/tr?id=${id}&ev=PageView&noscript=1`}
+              alt=""
+            />
+          ))}
         </noscript>
         <MetaPixelPageView />
         <Script id="strip-bis" strategy="beforeInteractive">{`
