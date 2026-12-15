@@ -1,5 +1,8 @@
 // Every pixel listed here is initialised on page load; each fbq("track") call then
 // reaches all of them, so PageView, ViewContent, AddToCart, Purchase etc. go to every pixel.
+import { ttqEvent, ttqIdentify, ttqTrack } from "./tiktokPixel";
+
+// Each tracking function below also sends the matching TikTok event.
 export const META_PIXEL_IDS = ["2346883336121456", "1036002422876750"];
 const CURRENCY = "PKR";
 
@@ -62,6 +65,7 @@ export function identifyMetaUser(user: {
   if (postalCode) data.zp = postalCode;
   if (user.externalId) data.external_id = user.externalId;
   for (const id of META_PIXEL_IDS) window.fbq("init", id, data);
+  ttqIdentify({ email, phone, externalId: user.externalId });
 }
 
 function normalizePhone(phone?: string) {
@@ -73,6 +77,7 @@ function normalizePhone(phone?: string) {
 }
 
 export function trackViewContent(product: { id: string; name: string; category?: string; price: number }) {
+  ttqTrack("ViewContent", [{ id: product.id, quantity: 1, item_price: product.price, name: product.name }]);
   send(
     "ViewContent",
     contentPayload([{ id: product.id, quantity: 1, item_price: product.price }], {
@@ -94,6 +99,7 @@ export function trackCatalogView(input: { name: string; category: string; ids: s
 }
 
 export function trackAddToCart(product: { id: string; name: string; category?: string; price: number }, quantity = 1) {
+  ttqTrack("AddToCart", [{ id: product.id, quantity, item_price: product.price, name: product.name }]);
   send(
     "AddToCart",
     contentPayload([{ id: product.id, quantity, item_price: product.price }], {
@@ -106,6 +112,11 @@ export function trackAddToCart(product: { id: string; name: string; category?: s
 export function trackSearch(searchString: string, ids: string[]) {
   const query = searchString.trim();
   if (!query) return;
+  ttqEvent("Search", {
+    search_string: query,
+    contents: ids.slice(0, 10).map((id) => ({ content_id: id, content_type: "product" })),
+    content_type: "product",
+  });
   send("Search", {
     search_string: query,
     content_ids: ids.slice(0, 10),
@@ -116,11 +127,13 @@ export function trackSearch(searchString: string, ids: string[]) {
 
 export function trackInitiateCheckout(contents: MetaContent[], value?: number) {
   if (!contents.length) return;
+  ttqTrack("InitiateCheckout", contents, value == null ? undefined : { value });
   send("InitiateCheckout", contentPayload(contents, value == null ? undefined : { value }));
 }
 
 export function trackAddPaymentInfo(contents: MetaContent[], value?: number) {
   if (!contents.length) return;
+  ttqTrack("AddPaymentInfo", contents, value == null ? undefined : { value });
   send("AddPaymentInfo", contentPayload(contents, value == null ? undefined : { value }));
 }
 
@@ -133,6 +146,7 @@ export function trackPurchase(orderId: string, contents: MetaContent[], value: n
   } catch {
     // Still send the event if storage is blocked. The order id is the dedupe key.
   }
+  ttqTrack("CompletePayment", contents, { value, order_id: orderId }, orderId);
   send(
     "Purchase",
     contentPayload(contents, { value, order_id: orderId }),
@@ -141,6 +155,7 @@ export function trackPurchase(orderId: string, contents: MetaContent[], value: n
 }
 
 export function trackCompleteRegistration(email?: string) {
+  ttqEvent("CompleteRegistration");
   send("CompleteRegistration", { status: true, content_name: "Empulse account", currency: CURRENCY });
   if (email) identifyMetaUser({ email });
 }

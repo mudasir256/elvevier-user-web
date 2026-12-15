@@ -4,6 +4,7 @@ import { usePathname } from "next/navigation";
 import { useEffect, useRef } from "react";
 import { readCustomerSession } from "@/lib/customerSession";
 import { identifyMetaUser, trackCatalogView } from "@/lib/metaPixel";
+import { ttqPage } from "@/lib/tiktokPixel";
 
 declare global {
   interface Window {
@@ -23,7 +24,7 @@ function identifyFromSession() {
   });
 }
 
-/** Fires PageView on client navigations. The base snippet already tracks the first load. */
+/** Fires Meta PageView and TikTok page() on client navigations. The base snippets already track the first load. */
 export function MetaPixelPageView() {
   const pathname = usePathname();
   const skipInitial = useRef(true);
@@ -42,6 +43,7 @@ export function MetaPixelPageView() {
     }
     if (pathname.startsWith("/admin")) return;
     window.fbq?.("track", "PageView");
+    ttqPage();
   }, [pathname]);
 
   return null;
